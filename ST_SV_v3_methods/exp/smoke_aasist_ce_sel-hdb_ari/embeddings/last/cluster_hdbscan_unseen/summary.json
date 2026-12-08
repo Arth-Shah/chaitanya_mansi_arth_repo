@@ -1,0 +1,26 @@
+{
+  "chosen": {
+    "score": 0.14260727622780622,
+    "project": "lda",
+    "selection": "leaf",
+    "min_cluster_size": 50,
+    "min_samples": 5
+  },
+  "test": {
+    "n_points": 12809,
+    "n_systems": 43,
+    "n_clusters": 10,
+    "noise_frac": 0.8470606604731048,
+    "ari": 0.08695744831928828,
+    "ami": 0.12176395734171219,
+    "homogeneity": 0.948195323805976,
+    "completeness": 0.41456799838737024,
+    "v_measure": 0.5769034594177855,
+    "ari_clustered_only": 0.4058420859330647,
+    "purity_clustered_only": 0.5701888718734048
+  },
+  "confound_nmi": {
+    "system": 0.7327499307073131,
+    "language": 0.6683654357227219
+  }
+}

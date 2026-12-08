@@ -1,0 +1,15 @@
+                                                 precision    recall  f1-score   support
+
+                                    griffin_lim     0.0000    0.0000    0.0000      20.0
+              tts_models_en_ljspeech_fast_pitch     0.0000    0.0000    0.0000      20.0
+           tts_models_en_ljspeech_speedy-speech     0.0000    0.0000    0.0000      20.0
+              tts_models_en_ljspeech_vits--neon     0.0000    0.0000    0.0000      20.0
+                tts_models_fr_mai_tacotron2-DDC     0.0000    0.0000    0.0000       0.0
+              tts_models_it_mai_female_glow-tts     0.0000    0.0000    0.0000      20.0
+tts_models_multilingual_multi-dataset_xtts_v1.1     0.0000    0.0000    0.0000      20.0
+  tts_models_multilingual_multi-dataset_xtts_v2     0.0000    0.0000    0.0000      20.0
+                                         vixTTS     0.0000    0.0000    0.0000      20.0
+
+                                       accuracy                         0.0000     160.0
+                                      macro avg     0.0000    0.0000    0.0000     160.0
+                                   weighted avg     0.0000    0.0000    0.0000     160.0

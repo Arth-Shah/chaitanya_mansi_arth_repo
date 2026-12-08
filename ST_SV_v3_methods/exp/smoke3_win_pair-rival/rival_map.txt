@@ -1,0 +1,27 @@
+system                                             family         voice              rivals
+Mars5                                              None           None               -
+MeloTTS                                            None           None               -
+Metavoice-1B                                       None           None               -
+facebook_mms-tts-deu                               vits           None               tts_models_de_css10_vits-neon, tts_models_en_ljspeech_vits--neon, tts_models_fr_css10_vits, tts_models_it_mai_female_vits, tts_models_it_mai_male_vits, tts_models_lt_cv_vits
+griffin_lim                                        griffin-lim    None               -
+suno_bark                                          bark           None               suno_bark-small
+suno_bark-small                                    bark           None               suno_bark
+tts_models_de_css10_vits-neon                      vits           de_css10           facebook_mms-tts-deu, tts_models_en_ljspeech_vits--neon, tts_models_fr_css10_vits, tts_models_it_mai_female_vits, tts_models_it_mai_male_vits, tts_models_lt_cv_vits
+tts_models_de_thorsten_tacotron2-DDC               tacotron2      de_thorsten        tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_fr_mai_tacotron2-DDC
+tts_models_en_ljspeech_fast_pitch                  fastpitch      en_ljspeech        tts_models_en_ljspeech_speedy-speech, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_en_ljspeech_vits--neon
+tts_models_en_ljspeech_speedy-speech               speedy-speech  en_ljspeech        tts_models_en_ljspeech_fast_pitch, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_en_ljspeech_vits--neon
+tts_models_en_ljspeech_tacotron2-DCA               tacotron2      en_ljspeech        tts_models_de_thorsten_tacotron2-DDC, tts_models_en_ljspeech_fast_pitch, tts_models_en_ljspeech_speedy-speech, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_en_ljspeech_vits--neon, tts_models_fr_mai_tacotron2-DDC
+tts_models_en_ljspeech_tacotron2-DDC               tacotron2      en_ljspeech        tts_models_de_thorsten_tacotron2-DDC, tts_models_en_ljspeech_fast_pitch, tts_models_en_ljspeech_speedy-speech, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_en_ljspeech_vits--neon, tts_models_fr_mai_tacotron2-DDC
+tts_models_en_ljspeech_tacotron2-DDC_ph            tacotron2      en_ljspeech        tts_models_de_thorsten_tacotron2-DDC, tts_models_en_ljspeech_fast_pitch, tts_models_en_ljspeech_speedy-speech, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_vits--neon, tts_models_fr_mai_tacotron2-DDC
+tts_models_en_ljspeech_vits--neon                  vits           en_ljspeech        facebook_mms-tts-deu, tts_models_de_css10_vits-neon, tts_models_en_ljspeech_fast_pitch, tts_models_en_ljspeech_speedy-speech, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_fr_css10_vits, tts_models_it_mai_female_vits, tts_models_it_mai_male_vits, tts_models_lt_cv_vits
+tts_models_fr_css10_vits                           vits           fr_css10           facebook_mms-tts-deu, tts_models_de_css10_vits-neon, tts_models_en_ljspeech_vits--neon, tts_models_it_mai_female_vits, tts_models_it_mai_male_vits, tts_models_lt_cv_vits
+tts_models_fr_mai_tacotron2-DDC                    tacotron2      fr_mai             tts_models_de_thorsten_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph
+tts_models_it_mai_female_glow-tts                  glow-tts       it_mai_female      tts_models_it_mai_female_vits
+tts_models_it_mai_female_vits                      vits           it_mai_female      facebook_mms-tts-deu, tts_models_de_css10_vits-neon, tts_models_en_ljspeech_vits--neon, tts_models_fr_css10_vits, tts_models_it_mai_female_glow-tts, tts_models_it_mai_male_vits, tts_models_lt_cv_vits
+tts_models_it_mai_male_vits                        vits           it_mai_male        facebook_mms-tts-deu, tts_models_de_css10_vits-neon, tts_models_en_ljspeech_vits--neon, tts_models_fr_css10_vits, tts_models_it_mai_female_vits, tts_models_lt_cv_vits
+tts_models_lt_cv_vits                              vits           lt_cv              facebook_mms-tts-deu, tts_models_de_css10_vits-neon, tts_models_en_ljspeech_vits--neon, tts_models_fr_css10_vits, tts_models_it_mai_female_vits, tts_models_it_mai_male_vits
+tts_models_multilingual_multi-dataset_xtts_v1.1    xtts           None               tts_models_multilingual_multi-dataset_xtts_v2, vixTTS
+tts_models_multilingual_multi-dataset_xtts_v2      xtts           None               tts_models_multilingual_multi-dataset_xtts_v1.1, vixTTS
+vixTTS                                             xtts           None               tts_models_multilingual_multi-dataset_xtts_v1.1, tts_models_multilingual_multi-dataset_xtts_v2
+
+20 of 24 systems have at least one rival.

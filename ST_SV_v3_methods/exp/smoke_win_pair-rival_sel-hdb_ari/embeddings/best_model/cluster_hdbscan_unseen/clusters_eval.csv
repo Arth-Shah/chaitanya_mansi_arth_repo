@@ -1,0 +1,8 @@
+cluster,size,n_systems,top_system,purity,composition
+6,524,7,tts_models_fa_custom_glow-tts,0.445,tts_models_fa_custom_glow-tts (233); tts_models_it_mai_male_glow-tts (207); tts_models_zh-CN_baker_tacotron2-DDC-GST (77); tts_models_en_blizzard2013_capacitron-t2-c50 (4)
+5,312,8,tts_models_de_thorsten_vits,0.606,tts_models_de_thorsten_vits (189); tts_models_da_cv_vits (50); tts_models_de_thorsten_tacotron2-DCA (31); tts_models_uk_mai_glow-tts (28)
+3,256,17,tts_models_en_ek1_tacotron2,0.469,tts_models_en_ek1_tacotron2 (120); tts_models_multilingual_multi-dataset_bark (36); tts_models_el_cv_vits (15); microsoft_speecht5_tts (15)
+2,207,7,tts_models_bn_custom_vits-male,0.686,tts_models_bn_custom_vits-male (142); facebook_mms-tts-hun (28); facebook_mms-tts-fin (26); microsoft_speecht5_tts (8)
+0,128,5,tts_models_lv_cv_vits,0.406,tts_models_lv_cv_vits (52); tts_models_en_ljspeech_overflow (25); optispeech (24); tts_models_en_ljspeech_vits (20)
+4,76,4,facebook_mms-tts-hun,0.882,facebook_mms-tts-hun (67); facebook_mms-tts-swe (4); tts_models_tr_common-voice_glow-tts (4); facebook_mms-tts-fra (1)
+1,59,4,tts_models_hu_css10_vits,0.339,tts_models_hu_css10_vits (20); tts_models_ro_cv_vits (20); tts_models_mt_cv_vits (16); tts_models_sl_cv_vits (3)

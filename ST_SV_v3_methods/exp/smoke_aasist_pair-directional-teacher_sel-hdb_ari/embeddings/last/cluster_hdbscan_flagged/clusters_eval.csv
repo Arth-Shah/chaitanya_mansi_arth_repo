@@ -1,0 +1,6 @@
+cluster,size,n_systems,top_system,purity,composition
+3,5014,48,tts_models_fa_custom_glow-tts,0.06,tts_models_fa_custom_glow-tts (300); tts_models_it_mai_male_glow-tts (297); facebook_mms-tts-deu (274); facebook_mms-tts-swe (260)
+2,53,7,tts_models_pt_cv_vits,0.774,tts_models_pt_cv_vits (41); tts_models_multilingual_multi-dataset_xtts_v1.1 (6); tts_models_bn_custom_vits-female (2); tts_models_bg_cv_vits (1)
+0,23,1,tts_models_zh-CN_baker_tacotron2-DDC-GST,1.0,tts_models_zh-CN_baker_tacotron2-DDC-GST (23)
+1,17,7,tts_models_multilingual_multi-dataset_xtts_v1.1,0.353,tts_models_multilingual_multi-dataset_xtts_v1.1 (6); tts_models_bn_custom_vits-female (6); tts_models_el_cv_vits (1); MatchaTTS (1)
+4,12,1,MeloTTS,1.0,MeloTTS (12)

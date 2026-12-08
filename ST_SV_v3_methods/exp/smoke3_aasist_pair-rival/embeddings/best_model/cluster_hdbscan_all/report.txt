@@ -1,0 +1,39 @@
+[none] dim 160 | eval cosine verification EER 37.72% TPR@1%FPR 8.2% TPR@0.1%FPR 1.5%
+[pca] dim 32 | eval cosine verification EER 37.72% TPR@1%FPR 8.2% TPR@0.1%FPR 1.7%
+[lda] dim 23 | eval cosine verification EER 22.13% TPR@1%FPR 22.5% TPR@0.1%FPR 5.8%
+
+chosen on dev: {'score': 0.16813270095305743, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 10, 'min_samples': 20}
+EVAL (all): n_points 18600 | n_systems 64 | n_clusters 9 | noise_frac 0.902 | ari 0.064 | ami 0.086 | homogeneity 0.967 | completeness 0.433 | v_measure 0.598 | ari_clustered_only 0.410 | purity_clustered_only 0.490
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.700
+  language                  0.644
+
+largest clusters:
+ cluster  size  n_systems                      top_system  purity                                                                                                                                                         composition
+       7   617         14     tts_models_de_thorsten_vits   0.366             tts_models_de_thorsten_vits (226); tts_models_de_thorsten_tacotron2-DDC (219); tts_models_fr_css10_vits (99); tts_models_de_thorsten_tacotron2-DCA (49)
+       6   315         24 tts_models_fr_mai_tacotron2-DDC   0.349                      tts_models_fr_mai_tacotron2-DDC (110); tts_models_en_ek1_tacotron2 (59); suno_bark-small (35); tts_models_multilingual_multi-dataset_bark (25)
+       3   315          7   tts_models_fa_custom_glow-tts   0.651                                      tts_models_fa_custom_glow-tts (205); tts_models_it_mai_male_glow-tts (68); facebook_mms-tts-hun (23); facebook_mms-tts-deu (8)
+       0   278          7 tts_models_en_ljspeech_glow-tts   0.317 tts_models_en_ljspeech_glow-tts (88); tts_models_en_ljspeech_tacotron2-DCA (43); tts_models_en_ljspeech_overflow (37); tts_models_en_ljspeech_tacotron2-DDC_ph (36)
+       5   109          9   tts_models_it_mai_female_vits   0.817                         tts_models_it_mai_female_vits (89); tts_models_el_cv_vits (9); tts_models_hu_css10_vits (3); tts_models_multilingual_multi-dataset_bark (2)
+       1    94          4           tts_models_lt_cv_vits   0.883                                                         tts_models_lt_cv_vits (83); tts_models_ro_cv_vits (9); tts_models_da_cv_vits (1); tts_models_sl_cv_vits (1)
+       4    43          1   tts_models_de_css10_vits-neon   1.000                                                                                                                                  tts_models_de_css10_vits-neon (43)
+       2    32          1       tts_models_en_jenny_jenny   1.000                                                                                                                                      tts_models_en_jenny_jenny (32)
+       8    16          1      tts_models_uk_mai_glow-tts   1.000                                                                                                                                     tts_models_uk_mai_glow-tts (16)
+
+systems split most / merged most:
+                                       system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used shares_cluster_with
+                                 Metavoice-1B 300         1.0            -1           0.0                0                    
+                                      MeloTTS 300         1.0            -1           0.0                0                    
+                                WhisperSpeech 300         1.0            -1           0.0                0                    
+                                  OpenVoiceV2 300         1.0            -1           0.0                0                    
+                                       e2-tts 300         1.0            -1           0.0                0                    
+                                       f5-tts 300         1.0            -1           0.0                0                    
+                         facebook_mms-tts-fra 300         1.0            -1           0.0                0                    
+                         facebook_mms-tts-fin 300         1.0            -1           0.0                0                    
+                        tts_models_lv_cv_vits 300         1.0            -1           0.0                0                    
+                        tts_models_mt_cv_vits 300         1.0            -1           0.0                0                    
+tts_models_multilingual_multi-dataset_xtts_v2 300         1.0            -1           0.0                0                    
+                        tts_models_pt_cv_vits 300         1.0            -1           0.0                0                    
+                        tts_models_sv_cv_vits 300         1.0            -1           0.0                0                    
+          tts_models_tr_common-voice_glow-tts 300         1.0            -1           0.0                0                    
+      tts_models_en_multi-dataset_tortoise-v2 300         1.0            -1           0.0                0                    

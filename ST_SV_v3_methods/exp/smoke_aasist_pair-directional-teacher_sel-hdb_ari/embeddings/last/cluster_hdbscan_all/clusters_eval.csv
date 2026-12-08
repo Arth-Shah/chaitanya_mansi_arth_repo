@@ -1,0 +1,9 @@
+cluster,size,n_systems,top_system,purity,composition
+5,682,10,tts_models_de_thorsten_tacotron2-DDC,0.356,tts_models_de_thorsten_tacotron2-DDC (243); tts_models_de_thorsten_vits (234); tts_models_fr_css10_vits (160); tts_models_de_thorsten_tacotron2-DCA (24)
+4,493,11,tts_models_fa_custom_glow-tts,0.523,tts_models_fa_custom_glow-tts (258); tts_models_it_mai_male_glow-tts (153); tts_models_en_blizzard2013_capacitron-t2-c50 (25); facebook_mms-tts-deu (19)
+1,264,9,tts_models_en_ljspeech_glow-tts,0.295,tts_models_en_ljspeech_glow-tts (78); tts_models_en_ljspeech_overflow (36); tts_models_en_ljspeech_tacotron2-DDC (36); tts_models_en_ljspeech_vits (36)
+2,187,5,tts_models_lt_cv_vits,0.743,tts_models_lt_cv_vits (139); tts_models_mt_cv_vits (25); tts_models_ro_cv_vits (20); tts_models_sl_cv_vits (2)
+7,118,17,tts_models_en_ek1_tacotron2,0.229,tts_models_en_ek1_tacotron2 (27); tts_models_multilingual_multi-dataset_bark (20); suno_bark-small (19); tts_models_fr_mai_tacotron2-DDC (13)
+6,84,9,tts_models_fr_mai_tacotron2-DDC,0.786,tts_models_fr_mai_tacotron2-DDC (66); tts_models_en_ek1_tacotron2 (4); suno_bark-small (4); suno_bark (3)
+3,46,1,tts_models_de_css10_vits-neon,1.0,tts_models_de_css10_vits-neon (46)
+0,30,1,tts_models_tr_common-voice_glow-tts,1.0,tts_models_tr_common-voice_glow-tts (30)

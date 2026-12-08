@@ -1,0 +1,3 @@
+cluster,size,n_systems,top_system,purity,composition
+0,6743,56,tts_models_fa_custom_glow-tts,0.044,tts_models_fa_custom_glow-tts (300); tts_models_it_mai_male_glow-tts (299); tts_models_zh-CN_baker_tacotron2-DDC-GST (283); facebook_mms-tts-deu (275)
+1,10,2,MeloTTS,0.9,MeloTTS (9); OpenVoiceV2 (1)

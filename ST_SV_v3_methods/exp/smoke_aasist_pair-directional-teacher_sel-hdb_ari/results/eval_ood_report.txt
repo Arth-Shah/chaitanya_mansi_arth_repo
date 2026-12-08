@@ -1,0 +1,10 @@
+EER 36.94% | AUROC 67.51% | accuracy 63.52% | threshold (from dev) 0.0000
+
+              precision    recall  f1-score   support
+
+   known (0)     0.4590    0.6262    0.5297       420
+  unseen (1)     0.7779    0.6395    0.7020       860
+
+    accuracy                         0.6352      1280
+   macro avg     0.6185    0.6329    0.6158      1280
+weighted avg     0.6733    0.6352    0.6455      1280

@@ -1,0 +1,28 @@
+                                                 precision    recall  f1-score   support
+
+                                          Mars5     0.0000    0.0000    0.0000        20
+                                        MeloTTS     0.1944    0.3500    0.2500        20
+                                   Metavoice-1B     0.9091    0.5000    0.6452        20
+                           facebook_mms-tts-deu     0.4500    0.4500    0.4500        20
+                                    griffin_lim     0.0000    0.0000    0.0000        20
+                                      suno_bark     0.0000    0.0000    0.0000        20
+                                suno_bark-small     0.0000    0.0000    0.0000        20
+                  tts_models_de_css10_vits-neon     0.2373    0.7000    0.3544        20
+           tts_models_de_thorsten_tacotron2-DDC     0.0000    0.0000    0.0000        20
+              tts_models_en_ljspeech_fast_pitch     0.0000    0.0000    0.0000         0
+           tts_models_en_ljspeech_tacotron2-DCA     0.1569    0.4000    0.2254        20
+           tts_models_en_ljspeech_tacotron2-DDC     0.2174    0.2500    0.2326        20
+        tts_models_en_ljspeech_tacotron2-DDC_ph     0.6250    0.2500    0.3571        20
+              tts_models_en_ljspeech_vits--neon     0.8333    0.2500    0.3846        20
+                       tts_models_fr_css10_vits     0.0000    0.0000    0.0000        20
+                tts_models_fr_mai_tacotron2-DDC     0.0000    0.0000    0.0000        20
+                  tts_models_it_mai_female_vits     0.1277    0.3000    0.1791        20
+                    tts_models_it_mai_male_vits     0.1165    0.6000    0.1951        20
+                          tts_models_lt_cv_vits     0.3438    0.5500    0.4231        20
+tts_models_multilingual_multi-dataset_xtts_v1.1     0.0000    0.0000    0.0000        20
+  tts_models_multilingual_multi-dataset_xtts_v2     0.3125    0.2500    0.2778        20
+                                         vixTTS     0.0000    0.0000    0.0000        20
+
+                                       accuracy                         0.2310       420
+                                      macro avg     0.2056    0.2205    0.1807       420
+                                   weighted avg     0.2154    0.2310    0.1893       420

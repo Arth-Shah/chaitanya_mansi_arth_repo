@@ -1,0 +1,41 @@
+{
+  "model_path": "exp/smoke_aasist_pair-directional-teacher_sel-hdb_ari/last.pth",
+  "model_type": "aasist",
+  "head": "pair",
+  "emb_dim": 0,
+  "known_systems": [
+    "Mars5",
+    "MeloTTS",
+    "Metavoice-1B",
+    "facebook_mms-tts-deu",
+    "griffin_lim",
+    "suno_bark",
+    "suno_bark-small",
+    "tts_models_de_css10_vits-neon",
+    "tts_models_de_thorsten_tacotron2-DDC",
+    "tts_models_en_ljspeech_fast_pitch",
+    "tts_models_en_ljspeech_speedy-speech",
+    "tts_models_en_ljspeech_tacotron2-DCA",
+    "tts_models_en_ljspeech_tacotron2-DDC",
+    "tts_models_en_ljspeech_tacotron2-DDC_ph",
+    "tts_models_en_ljspeech_vits--neon",
+    "tts_models_fr_css10_vits",
+    "tts_models_fr_mai_tacotron2-DDC",
+    "tts_models_it_mai_female_glow-tts",
+    "tts_models_it_mai_female_vits",
+    "tts_models_it_mai_male_vits",
+    "tts_models_lt_cv_vits",
+    "tts_models_multilingual_multi-dataset_xtts_v1.1",
+    "tts_models_multilingual_multi-dataset_xtts_v2",
+    "vixTTS"
+  ],
+  "ood_method": "knn",
+  "ood_threshold": 1.9669532775878906e-06,
+  "nsd_threshold": 1.9669532775878906e-06,
+  "train_per_class": 300,
+  "splits": {
+    "train": 7200,
+    "dev": 12000,
+    "eval": 33791
+  }
+}

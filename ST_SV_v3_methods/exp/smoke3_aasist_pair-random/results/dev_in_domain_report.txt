@@ -1,0 +1,26 @@
+                                                 precision    recall  f1-score   support
+
+                                          Mars5     0.0000    0.0000    0.0000         0
+                                        MeloTTS     0.0000    0.0000    0.0000         0
+                                   Metavoice-1B     0.0000    0.0000    0.0000         0
+                                    griffin_lim     0.0000    0.0000    0.0000        20
+                                      suno_bark     0.0000    0.0000    0.0000         0
+           tts_models_de_thorsten_tacotron2-DDC     0.0000    0.0000    0.0000         0
+              tts_models_en_ljspeech_fast_pitch     0.2500    0.1500    0.1875        20
+           tts_models_en_ljspeech_speedy-speech     0.3636    0.2000    0.2581        20
+           tts_models_en_ljspeech_tacotron2-DCA     0.0000    0.0000    0.0000         0
+           tts_models_en_ljspeech_tacotron2-DDC     0.0000    0.0000    0.0000         0
+              tts_models_en_ljspeech_vits--neon     0.6000    0.1500    0.2400        20
+                       tts_models_fr_css10_vits     0.0000    0.0000    0.0000         0
+                tts_models_fr_mai_tacotron2-DDC     0.0000    0.0000    0.0000         0
+              tts_models_it_mai_female_glow-tts     0.7500    0.1500    0.2500        20
+                  tts_models_it_mai_female_vits     0.0000    0.0000    0.0000         0
+                    tts_models_it_mai_male_vits     0.0000    0.0000    0.0000         0
+                          tts_models_lt_cv_vits     0.0000    0.0000    0.0000         0
+tts_models_multilingual_multi-dataset_xtts_v1.1     0.0000    0.0000    0.0000        20
+  tts_models_multilingual_multi-dataset_xtts_v2     0.4000    0.1000    0.1600        20
+                                         vixTTS     0.0000    0.0000    0.0000        20
+
+                                       accuracy                         0.0938       160
+                                      macro avg     0.1182    0.0375    0.0548       160
+                                   weighted avg     0.2955    0.0938    0.1369       160

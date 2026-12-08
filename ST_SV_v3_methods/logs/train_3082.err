@@ -1,0 +1,30 @@
+Epoch [1/1] pair-random:   0%|          | 0/15 [00:00<?, ?it/s]Epoch [1/1] pair-random:   0%|          | 0/15 [00:00<?, ?it/s, loss=0.9117, pair_acc=44.79]Epoch [1/1] pair-random:   0%|          | 0/15 [00:01<?, ?it/s, loss=0.8732, pair_acc=48.96]Epoch [1/1] pair-random:   0%|          | 0/15 [00:01<?, ?it/s, loss=0.8702, pair_acc=49.65]Epoch [1/1] pair-random:   0%|          | 0/15 [00:01<?, ?it/s, loss=0.8580, pair_acc=50.26]Epoch [1/1] pair-random:   0%|          | 0/15 [00:02<?, ?it/s, loss=0.8510, pair_acc=49.17]Epoch [1/1] pair-random:   0%|          | 0/15 [00:02<?, ?it/s, loss=0.8447, pair_acc=50.00]Epoch [1/1] pair-random:   0%|          | 0/15 [00:02<?, ?it/s, loss=0.8406, pair_acc=50.45]Epoch [1/1] pair-random:   0%|          | 0/15 [00:03<?, ?it/s, loss=0.8359, pair_acc=50.13]Epoch [1/1] pair-random:   0%|          | 0/15 [00:03<?, ?it/s, loss=0.8381, pair_acc=50.46]Epoch [1/1] pair-random:   0%|          | 0/15 [00:03<?, ?it/s, loss=0.8342, pair_acc=50.42]Epoch [1/1] pair-random:   0%|          | 0/15 [00:04<?, ?it/s, loss=0.8270, pair_acc=50.85]Epoch [1/1] pair-random:   0%|          | 0/15 [00:04<?, ?it/s, loss=0.8290, pair_acc=50.78]Epoch [1/1] pair-random:   0%|          | 0/15 [00:04<?, ?it/s, loss=0.8255, pair_acc=51.04]Epoch [1/1] pair-random:   0%|          | 0/15 [00:05<?, ?it/s, loss=0.8241, pair_acc=51.12]Epoch [1/1] pair-random:   0%|          | 0/15 [00:05<?, ?it/s, loss=0.8187, pair_acc=51.67]Epoch [1/1] pair-random: 100%|██████████| 15/15 [00:05<00:00,  2.69it/s, loss=0.8187, pair_acc=51.67]
+Reference (train):   0%|          | 0/8 [00:00<?, ?it/s]Reference (train): 100%|██████████| 8/8 [00:01<00:00,  4.72it/s]
+Dev 1:   0%|          | 0/8 [00:00<?, ?it/s]Dev 1: 100%|██████████| 8/8 [00:01<00:00,  4.32it/s]
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+train (detector):   0%|          | 0/868 [00:00<?, ?it/s]train (detector):  36%|███▌      | 313/868 [01:00<01:46,  5.21it/s]train (detector):  36%|███▌      | 313/868 [01:20<01:46,  5.21it/s]train (detector):  72%|███████▏  | 628/868 [02:00<00:45,  5.23it/s]train (detector):  72%|███████▏  | 628/868 [02:20<00:45,  5.23it/s]train (detector): 100%|██████████| 868/868 [02:45<00:00,  5.24it/s]
+dev:   0%|          | 0/8 [00:00<?, ?it/s]dev: 100%|██████████| 8/8 [00:01<00:00,  4.17it/s]
+eval:   0%|          | 0/20 [00:00<?, ?it/s]eval: 100%|██████████| 20/20 [00:04<00:00,  4.90it/s]

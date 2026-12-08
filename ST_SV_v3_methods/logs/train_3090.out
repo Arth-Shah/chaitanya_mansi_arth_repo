@@ -1,0 +1,48 @@
+Job 3090 on gpunode1 | stage all | batch default
+name, memory.total [MiB], memory.used [MiB]
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 14 MiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 256 MiB
+torch 2.12.0+cu130 | GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition
+[run] model win | objective pair (random) | emb_dim 0 | seed 688 | detector knn | select hdb_ari | batch 32 | eval batch 64 | epochs 1 | out exp/smoke3_win_pair-random
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] train: 55500 clips, 24 known systems
+[INFO] dev  : 12000 clips, 25 systems (8 known, 17 unseen)
+[INFO] pairwise objective: mixup switched off (a mixed clip has no single source)
+[INFO] pairwise: 8 generators x 4 clips per batch, mining random, 15 batches/epoch | rival map -> exp/smoke3_win_pair-random/rival_map.txt
+[INFO] reference set (detector, prototypes, centring): 480 train clips | dev: 500 clips
+[INFO] win classifier: 167,525 trainable parameters | device cuda
+[INFO] head pair (mining random) | fingerprint dim 64 | unseen detector knn
+[INFO] batch_size 32 (no mixup), eval_batch_size 64, lr 0.0001, selecting on hdb_ari
+[INFO] dev HDBSCAN: ARI 0.115 | noise 0.70 | purity 0.33 | 4 clusters | lda/eom/mcs10/ms5 | 0.0 min
+Epoch 1: lr 1.00e-04 | train loss 1.7239 acc 53.26 | dev OOD acc 47.40 EER 52.57 AUROC 47.19 | known acc 11.88 loss 3.1775 | open-set acc 32.80 | SV EER 38.48 TPR@0.1% 1.4 | HDB ARI 0.115 | margin 0.000 | 0.1 min  -> NEW BEST hdb_ari 0.1150, saved exp/smoke3_win_pair-random/best_model.pth
+[DONE] best hdb_ari = 0.1149843605248409 at epoch 1 -> exp/smoke3_win_pair-random/best_model.pth
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] win model exp/smoke3_win_pair-random/best_model.pth | head pair (mining random) | fingerprint dim 64 | detector knn | 24 known systems | batch_size 64 | device cuda
+[INFO] Fitting the detectors on 55500 train clips
+[INFO] knn dev EER 53.64% -> threshold 8.58307e-06 (ood_score >= threshold = UNSEEN)
+DEV   n=500 (known 160, unseen 340) | known-system acc 11.88 | knn OOD acc 46.40 EER 53.64 AUROC 46.10 | open-set acc 32.20 | SV EER 38.99 TPR@1%FPR 6.8 TPR@0.1%FPR 1.3
+EVAL  n=1280 (known 420, unseen 860) | known-system acc 20.48 | knn OOD acc 65.23 EER 35.12 AUROC 68.44 | open-set acc 48.28 | SV EER 33.68 TPR@1%FPR 5.9 TPR@0.1%FPR 0.9
+
+[closed-set + rejection, every detector]
+split detector  auroc   eer  ood_acc  open_set_acc  known_acc  threshold
+  dev      knn  46.10 53.64    46.40         32.20      11.88       0.00
+ eval      knn  68.44 35.12    65.23         48.28      20.48       0.00
+  dev      nsd  54.56 45.15    54.80         38.20      11.88     -66.79
+ eval      nsd  59.96 42.65    61.25         48.12      20.48     -66.79
+  dev      msp  43.77 55.46    44.60         33.40      11.88      -0.04
+ eval      msp  45.47 53.82    42.27         28.67      20.48      -0.04
+  dev maxlogit  47.46 51.97    48.00         33.60      11.88      -5.00
+ eval maxlogit  65.81 38.47    63.44         47.58      20.48      -5.00
+  dev   energy  54.61 44.71    55.40         38.80      11.88      -8.17
+ eval   energy  60.76 42.47    61.33         48.36      20.48      -8.17
+
+[claim-based enrolment]
+DEV all        R=1 | 25 claims | EER 39.35±0.79 | nDCF0.01 0.997 | TPR@0.01%FPR 0.4 | TPR@0.1%FPR 1.8 | TPR@1%FPR 7.3  (mean±std over 5 enrolment draws)
+DEV unseen     R=1 | 17 claims | EER 38.13±1.01 | nDCF0.01 0.993 | TPR@0.01%FPR 0.7 | TPR@0.1%FPR 2.3 | TPR@1%FPR 7.6  (mean±std over 5 enrolment draws)
+DEV all        R=5 | 25 claims | EER 35.93±0.84 | nDCF0.01 0.997 | TPR@0.01%FPR 0.4 | TPR@0.1%FPR 3.1 | TPR@1%FPR 9.6  (mean±std over 5 enrolment draws)
+DEV unseen     R=5 | 17 claims | EER 36.29±0.56 | nDCF0.01 0.992 | TPR@0.01%FPR 0.8 | TPR@0.1%FPR 4.4 | TPR@1%FPR 11.3  (mean±std over 5 enrolment draws)
+EVAL all       R=1 | 64 claims | EER 35.88±0.48 | nDCF0.01 0.999 | TPR@0.01%FPR 0.3 | TPR@0.1%FPR 1.2 | TPR@1%FPR 6.0  (mean±std over 5 enrolment draws)
+EVAL unseen    R=1 | 43 claims | EER 33.98±0.90 | nDCF0.01 0.998 | TPR@0.01%FPR 0.4 | TPR@0.1%FPR 1.3 | TPR@1%FPR 6.5  (mean±std over 5 enrolment draws)
+EVAL all       R=5 | 64 claims | EER 32.36±0.60 | nDCF0.01 0.999 | TPR@0.01%FPR 0.2 | TPR@0.1%FPR 1.3 | TPR@1%FPR 6.8  (mean±std over 5 enrolment draws)
+EVAL unseen    R=5 | 43 claims | EER 30.87±0.50 | nDCF0.01 0.999 | TPR@0.01%FPR 0.5 | TPR@0.1%FPR 2.3 | TPR@1%FPR 7.8  (mean±std over 5 enrolment draws)
+[DONE] results in exp/smoke3_win_pair-random/results

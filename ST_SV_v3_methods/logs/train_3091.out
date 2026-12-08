@@ -1,0 +1,21 @@
+Job 3091 on gpunode1 | stage all | batch default
+name, memory.total [MiB], memory.used [MiB]
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 14 MiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 256 MiB
+torch 2.12.0+cu130 | GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition
+[run] model win | objective pair (rival) | emb_dim 0 | seed 688 | detector knn | select hdb_ari | batch 32 | eval batch 64 | epochs 1 | out exp/smoke3_win_pair-rival
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] train: 55500 clips, 24 known systems
+[INFO] dev  : 12000 clips, 25 systems (8 known, 17 unseen)
+[INFO] pairwise objective: mixup switched off (a mixed clip has no single source)
+[INFO] pairwise: 8 generators x 4 clips per batch, mining rival, 15 batches/epoch | rival map -> exp/smoke3_win_pair-rival/rival_map.txt
+[INFO] reference set (detector, prototypes, centring): 480 train clips | dev: 500 clips
+[INFO] win classifier: 167,525 trainable parameters | device cuda
+[INFO] head pair (mining rival) | fingerprint dim 64 | unseen detector knn
+[INFO] batch_size 32 (no mixup), eval_batch_size 64, lr 0.0001, selecting on hdb_ari
+[INFO] rival pairs used this epoch: 360
+[INFO] dev HDBSCAN: ARI 0.109 | noise 0.81 | purity 0.50 | 4 clusters | lda/leaf/mcs10/ms5 | 0.0 min
+Epoch 1: lr 1.00e-04 | train loss 1.7524 acc 52.99 | dev OOD acc 50.00 EER 49.83 AUROC 50.58 | known acc 17.50 loss 3.1773 | open-set acc 34.80 | SV EER 35.98 TPR@0.1% 0.8 | HDB ARI 0.109 | margin 0.000 | 0.1 min  -> NEW BEST hdb_ari 0.1090, saved exp/smoke3_win_pair-rival/best_model.pth
+[DONE] best hdb_ari = 0.10896930623530732 at epoch 1 -> exp/smoke3_win_pair-rival/best_model.pth
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] win model exp/smoke3_win_pair-rival/best_model.pth | head pair (mining rival) | fingerprint dim 64 | detector knn | 24 known systems | batch_size 64 | device cuda

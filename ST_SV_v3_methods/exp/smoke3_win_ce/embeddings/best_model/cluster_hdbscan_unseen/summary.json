@@ -1,0 +1,26 @@
+{
+  "chosen": {
+    "score": 0.16872141884709663,
+    "project": "lda",
+    "selection": "eom",
+    "min_cluster_size": 25,
+    "min_samples": 5
+  },
+  "test": {
+    "n_points": 12809,
+    "n_systems": 43,
+    "n_clusters": 13,
+    "noise_frac": 0.8883597470528535,
+    "ari": 0.08357138524054432,
+    "ami": 0.1020712606709227,
+    "homogeneity": 0.9748522034263813,
+    "completeness": 0.41309021109872457,
+    "v_measure": 0.5802861823215452,
+    "ari_clustered_only": 0.5567508249408802,
+    "purity_clustered_only": 0.6622377622377622
+  },
+  "confound_nmi": {
+    "system": 0.8098124474235187,
+    "language": 0.7676363669717384
+  }
+}

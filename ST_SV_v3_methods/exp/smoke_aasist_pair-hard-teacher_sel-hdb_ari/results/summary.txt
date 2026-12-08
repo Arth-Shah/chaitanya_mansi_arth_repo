@@ -1,0 +1,12 @@
+DEV   n=500 (known 160, unseen 340) | known-system acc 21.88 | knn OOD acc 44.20 EER 55.92 AUROC 44.45 | open-set acc 30.40 | SV EER 33.64 TPR@1%FPR 6.3 TPR@0.1%FPR 1.2
+EVAL  n=1280 (known 420, unseen 860) | known-system acc 26.43 | knn OOD acc 63.75 EER 35.88 AUROC 67.10 | open-set acc 47.97 | SV EER 32.85 TPR@1%FPR 7.0 TPR@0.1%FPR 1.1
+
+ENROL (claim-based, paper protocol):
+DEV all        R=1 | 25 claims | EER 36.88±1.06 | nDCF0.01 0.998 | TPR@0.01%FPR 0.6 | TPR@0.1%FPR 2.0 | TPR@1%FPR 6.7  (mean±std over 5 enrolment draws)
+DEV unseen     R=1 | 17 claims | EER 36.42±1.51 | nDCF0.01 0.989 | TPR@0.01%FPR 1.1 | TPR@0.1%FPR 2.6 | TPR@1%FPR 9.0  (mean±std over 5 enrolment draws)
+DEV all        R=5 | 25 claims | EER 33.17±1.27 | nDCF0.01 0.993 | TPR@0.01%FPR 0.9 | TPR@0.1%FPR 2.9 | TPR@1%FPR 10.9  (mean±std over 5 enrolment draws)
+DEV unseen     R=5 | 17 claims | EER 33.97±0.34 | nDCF0.01 0.987 | TPR@0.01%FPR 1.2 | TPR@0.1%FPR 5.7 | TPR@1%FPR 14.4  (mean±std over 5 enrolment draws)
+EVAL all       R=1 | 64 claims | EER 37.09±0.72 | nDCF0.01 1.000 | TPR@0.01%FPR 0.2 | TPR@0.1%FPR 1.6 | TPR@1%FPR 7.0  (mean±std over 5 enrolment draws)
+EVAL unseen    R=1 | 43 claims | EER 35.34±1.45 | nDCF0.01 0.998 | TPR@0.01%FPR 0.4 | TPR@0.1%FPR 1.6 | TPR@1%FPR 7.8  (mean±std over 5 enrolment draws)
+EVAL all       R=5 | 64 claims | EER 32.51±0.27 | nDCF0.01 1.000 | TPR@0.01%FPR 0.2 | TPR@0.1%FPR 1.4 | TPR@1%FPR 9.7  (mean±std over 5 enrolment draws)
+EVAL unseen    R=5 | 43 claims | EER 31.65±0.47 | nDCF0.01 0.999 | TPR@0.01%FPR 0.3 | TPR@0.1%FPR 1.5 | TPR@1%FPR 10.4  (mean±std over 5 enrolment draws)

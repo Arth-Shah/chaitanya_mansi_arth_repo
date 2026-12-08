@@ -1,0 +1,22 @@
+Job 3094 on gpunode1 | stage all | batch default
+name, memory.total [MiB], memory.used [MiB]
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 14 MiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 256 MiB
+torch 2.12.0+cu130 | GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition
+[run] model win | objective pair (directional, teacher exp/smoke3_win_ce/best_model.pth) | emb_dim 0 | seed 688 | detector knn | select hdb_ari | batch 32 | eval batch 64 | epochs 1 | out exp/smoke3_win_pair-directional
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] train: 55500 clips, 24 known systems
+[INFO] dev  : 12000 clips, 25 systems (8 known, 17 unseen)
+[INFO] pairwise objective: mixup switched off (a mixed clip has no single source)
+[INFO] pairwise: 8 generators x 4 clips per batch, mining directional, 15 batches/epoch | rival map -> exp/smoke3_win_pair-directional/rival_map.txt
+[INFO] reference set (detector, prototypes, centring): 480 train clips | dev: 500 clips
+[INFO] win classifier: 167,525 trainable parameters | device cuda
+[INFO] head pair (mining directional) | fingerprint dim 64 | unseen detector knn
+[INFO] batch_size 32 (no mixup), eval_batch_size 64, lr 0.0001, selecting on hdb_ari
+[INFO] teacher exp/smoke3_win_ce/best_model.pth (win, softmax): 480 train fingerprints, dim 64
+[INFO] dev HDBSCAN: ARI 0.092 | noise 0.81 | purity 0.50 | 5 clusters | lda/leaf/mcs10/ms5 | 0.0 min
+Epoch 1: lr 1.00e-04 | train loss 1.5192 acc 57.78 | dev OOD acc 47.40 EER 52.57 AUROC 46.62 | known acc 20.00 loss 3.1771 | open-set acc 33.60 | SV EER 34.53 TPR@0.1% 1.3 | HDB ARI 0.092 | margin 0.000 | 0.1 min  -> NEW BEST hdb_ari 0.0920, saved exp/smoke3_win_pair-directional/best_model.pth
+[DONE] best hdb_ari = 0.0919909233036145 at epoch 1 -> exp/smoke3_win_pair-directional/best_model.pth
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] win model exp/smoke3_win_pair-directional/best_model.pth | head pair (mining directional) | fingerprint dim 64 | detector knn | 24 known systems | batch_size 64 | device cuda
+[INFO] Fitting the detectors on 55500 train clips

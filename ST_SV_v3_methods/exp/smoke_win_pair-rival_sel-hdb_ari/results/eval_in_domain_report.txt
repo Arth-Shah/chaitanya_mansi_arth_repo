@@ -1,0 +1,30 @@
+                                                 precision    recall  f1-score   support
+
+                                          Mars5     0.1333    0.1000    0.1143        20
+                                        MeloTTS     0.2500    0.1000    0.1429        20
+                                   Metavoice-1B     0.5909    0.6500    0.6190        20
+                           facebook_mms-tts-deu     0.5556    0.5000    0.5263        20
+                                    griffin_lim     0.0000    0.0000    0.0000        20
+                                      suno_bark     0.0000    0.0000    0.0000        20
+                                suno_bark-small     0.2500    0.0500    0.0833        20
+                  tts_models_de_css10_vits-neon     0.6250    0.2500    0.3571        20
+           tts_models_de_thorsten_tacotron2-DDC     0.3056    0.5500    0.3929        20
+              tts_models_en_ljspeech_fast_pitch     0.0000    0.0000    0.0000         0
+           tts_models_en_ljspeech_speedy-speech     0.0000    0.0000    0.0000         0
+           tts_models_en_ljspeech_tacotron2-DCA     0.0000    0.0000    0.0000        20
+           tts_models_en_ljspeech_tacotron2-DDC     0.0000    0.0000    0.0000        20
+        tts_models_en_ljspeech_tacotron2-DDC_ph     0.2000    0.0500    0.0800        20
+              tts_models_en_ljspeech_vits--neon     0.4000    0.2000    0.2667        20
+                       tts_models_fr_css10_vits     0.1739    0.4000    0.2424        20
+                tts_models_fr_mai_tacotron2-DDC     0.2267    0.8500    0.3579        20
+              tts_models_it_mai_female_glow-tts     0.0000    0.0000    0.0000         0
+                  tts_models_it_mai_female_vits     0.3333    0.2000    0.2500        20
+                    tts_models_it_mai_male_vits     0.1111    0.1000    0.1053        20
+                          tts_models_lt_cv_vits     0.5926    0.8000    0.6809        20
+tts_models_multilingual_multi-dataset_xtts_v1.1     0.0870    0.1000    0.0930        20
+  tts_models_multilingual_multi-dataset_xtts_v2     0.3529    0.3000    0.3243        20
+                                         vixTTS     0.0667    0.0500    0.0571        20
+
+                                       accuracy                         0.2500       420
+                                      macro avg     0.2189    0.2188    0.1956       420
+                                   weighted avg     0.2502    0.2500    0.2235       420

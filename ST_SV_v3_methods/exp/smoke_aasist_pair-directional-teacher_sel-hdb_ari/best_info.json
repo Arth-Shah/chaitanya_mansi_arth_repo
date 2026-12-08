@@ -1,0 +1,23 @@
+{
+  "epoch": 1,
+  "select_metric": "hdb_ari",
+  "n": 500,
+  "n_known": 160,
+  "n_unseen": 340,
+  "known_acc": 14.374999999999998,
+  "val_loss": 3.1778764724731445,
+  "ood_eer": 53.93382352941176,
+  "ood_auroc": 42.272058823529406,
+  "threshold": 2.562999725341797e-06,
+  "ood_acc": 46.0,
+  "open_set_acc": 31.4,
+  "sv_eer": 34.29352821175499,
+  "sv_tpr1": 5.7297149353657,
+  "sv_tpr01": 1.2790012211040465,
+  "hdb_ari": 0.10096873145841986,
+  "hdb_ami": 0.15973565434263573,
+  "hdb_noise": 0.722,
+  "hdb_purity": 0.302158273381295,
+  "hdb_clusters": 3,
+  "hdb_setting": "lda/eom/mcs10/ms10"
+}

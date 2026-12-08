@@ -1,0 +1,13 @@
+Approach 1 (closed-set + rejection): argmax over known generators, UNSEEN if score >= dev-EER threshold
+
+split detector  auroc   eer  ood_acc  open_set_acc  known_acc  threshold
+  dev      knn  47.57 50.90    49.00         35.40      20.62       0.00
+ eval      knn  68.28 36.53    63.12         47.58      28.81       0.00
+  dev      nsd  49.56 49.85    50.20         36.40      20.62     -66.79
+ eval      nsd  58.99 45.29    58.83         46.72      28.81     -66.79
+  dev      msp  47.59 55.15    44.80         34.00      20.62      -0.04
+ eval      msp  46.37 51.41    45.16         32.11      28.81      -0.04
+  dev maxlogit  46.68 53.93    46.00         33.60      20.62      -5.00
+ eval maxlogit  66.27 38.41    62.19         47.42      28.81      -5.00
+  dev   energy  50.09 48.79    51.20         37.00      20.62      -8.17
+ eval   energy  59.90 44.47    59.69         47.73      28.81      -8.17

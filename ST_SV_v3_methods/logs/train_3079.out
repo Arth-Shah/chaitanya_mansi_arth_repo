@@ -1,0 +1,19 @@
+Job 3079 on gpunode1 | stage all | batch default
+name, memory.total [MiB], memory.used [MiB]
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 14 MiB
+NVIDIA RTX PRO 6000 Blackwell Server Edition, 97887 MiB, 256 MiB
+torch 2.12.0+cu130 | GPU: NVIDIA RTX PRO 6000 Blackwell Server Edition
+[run] model aasist | objective ce | emb_dim 0 | seed 688 | detector knn | select hdb_ari | batch 32 | eval batch 64 | epochs 1 | out exp/smoke3_aasist_ce
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] train: 55500 clips, 24 known systems
+[INFO] dev  : 12000 clips, 25 systems (8 known, 17 unseen)
+[INFO] reference set (detector, prototypes, centring): 480 train clips | dev: 500 clips
+[INFO] aasist classifier: 301,408 trainable parameters | device cuda
+[INFO] head softmax | fingerprint dim 160 | unseen detector knn
+[INFO] batch_size 32 (x2 with mixup), eval_batch_size 64, lr 0.0001, selecting on hdb_ari
+[INFO] dev HDBSCAN: ARI 0.092 | noise 0.68 | purity 0.26 | 3 clusters | lda/eom/mcs10/ms5 | 0.0 min
+Epoch 1: lr 1.00e-04 | train loss 4.0536 acc 4.38 | dev OOD acc 47.60 EER 52.26 AUROC 44.47 | known acc 0.00 loss 3.2024 | open-set acc 32.20 | SV EER 30.63 TPR@0.1% 1.1 | HDB ARI 0.092 | margin 0.000 | 0.3 min  -> NEW BEST hdb_ari 0.0916, saved exp/smoke3_aasist_ce/best_model.pth
+[DONE] best hdb_ari = 0.09162428325557917 at epoch 1 -> exp/smoke3_aasist_ce/best_model.pth
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] aasist model exp/smoke3_aasist_ce/best_model.pth | head softmax | fingerprint dim 160 | detector knn | 24 known systems | batch_size 64 | device cuda
+[INFO] Fitting the detectors on 55500 train clips

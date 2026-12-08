@@ -1,0 +1,11 @@
+cluster,size,n_systems,top_system,purity,composition
+9,557,30,tts_models_fr_mai_tacotron2-DDC,0.237,tts_models_fr_mai_tacotron2-DDC (132); tts_models_en_ek1_tacotron2 (103); suno_bark-small (60); tts_models_multilingual_multi-dataset_bark (47)
+6,503,5,tts_models_fa_custom_glow-tts,0.519,tts_models_fa_custom_glow-tts (261); tts_models_it_mai_male_glow-tts (218); tts_models_da_cv_vits (20); tts_models_en_blizzard2013_capacitron-t2-c50 (3)
+8,182,5,tts_models_de_thorsten_vits,0.511,tts_models_de_thorsten_vits (93); tts_models_de_thorsten_tacotron2-DDC (74); tts_models_de_thorsten_tacotron2-DCA (12); tts_models_fr_css10_vits (2)
+7,110,2,tts_models_zh-CN_baker_tacotron2-DDC-GST,0.991,tts_models_zh-CN_baker_tacotron2-DDC-GST (109); tts_models_multilingual_multi-dataset_bark (1)
+4,100,7,tts_models_lt_cv_vits,0.5,tts_models_lt_cv_vits (50); tts_models_mt_cv_vits (36); tts_models_bg_cv_vits (8); facebook_mms-tts-deu (2)
+0,70,10,tts_models_en_jenny_jenny,0.557,tts_models_en_jenny_jenny (39); tts_models_en_ljspeech_vits (9); tts_models_bn_custom_vits-female (6); tts_models_en_ljspeech_overflow (3)
+5,57,4,facebook_mms-tts-hun,0.877,facebook_mms-tts-hun (50); facebook_mms-tts-swe (5); parler_tts_mini_v1 (1); facebook_mms-tts-deu (1)
+2,52,1,tts_models_de_css10_vits-neon,1.0,tts_models_de_css10_vits-neon (52)
+1,51,1,tts_models_sv_cv_vits,1.0,tts_models_sv_cv_vits (51)
+3,50,1,facebook_mms-tts-fin,1.0,facebook_mms-tts-fin (50)

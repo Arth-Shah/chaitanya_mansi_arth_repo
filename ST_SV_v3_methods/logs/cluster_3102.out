@@ -1,0 +1,372 @@
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] win exp/smoke_win_pair-rival_sel-hdb_ari/best_model.pth -> exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model | device cuda
+[INFO] train: 7200 clips, 24 systems
+[INFO] dev: 12000 clips, 25 systems
+[INFO] eval: 33791 clips, 64 systems
+[INFO] knn dev EER 53.44% -> threshold 1.09076e-05
+[DONE] embeddings in exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model
+[INFO] fit 7200 | tune 7500 (25 systems) | test 18600 (64 systems) | subset all
+[none] dim 64 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.0%
+[pca] dim 32 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.1%
+[lda] dim 23 | eval cosine verification EER 25.54% TPR@1%FPR 18.9% TPR@0.1%FPR 4.5%
+
+[TUNE] top settings on dev (by ari):
+project selection  min_cluster_size  min_samples  n_clusters  n_systems  noise_frac   ari   ami  v_measure  purity_clustered_only
+    lda       eom               100            5           6         25       0.731 0.181 0.187      0.552                  0.547
+    lda       eom                50            5           6         25       0.731 0.181 0.187      0.552                  0.547
+    lda       eom                25            5           6         25       0.731 0.181 0.187      0.552                  0.547
+    lda      leaf               100            5           7         25       0.786 0.167 0.179      0.559                  0.729
+    lda      leaf                25            5           8         25       0.800 0.157 0.172      0.559                  0.740
+    lda      leaf                50            5           8         25       0.800 0.157 0.172      0.559                  0.740
+    lda       eom                10            5          11         25       0.799 0.157 0.174      0.560                  0.760
+    lda      leaf                10            5          11         25       0.799 0.157 0.174      0.560                  0.760
+    lda      leaf                50           10           7         25       0.822 0.132 0.153      0.555                  0.774
+    lda      leaf               100           10           7         25       0.822 0.132 0.153      0.555                  0.774
+
+[none] dim 64 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.0%
+[pca] dim 32 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.1%
+[lda] dim 23 | eval cosine verification EER 25.54% TPR@1%FPR 18.9% TPR@0.1%FPR 4.5%
+
+chosen on dev: {'score': 0.18147844737508428, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (all): n_points 18600 | n_systems 64 | n_clusters 7 | noise_frac 0.882 | ari 0.080 | ami 0.099 | homogeneity 0.956 | completeness 0.434 | v_measure 0.597 | ari_clustered_only 0.390 | purity_clustered_only 0.422
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.667
+  language                  0.666
+
+largest clusters:
+ cluster  size  n_systems                           top_system  purity                                                                                                                                                                 composition
+       6   581         14 tts_models_de_thorsten_tacotron2-DDC   0.375                        tts_models_de_thorsten_tacotron2-DDC (218); tts_models_de_thorsten_vits (216); tts_models_da_cv_vits (51); tts_models_de_thorsten_tacotron2-DCA (39)
+       5   523          6        tts_models_fa_custom_glow-tts   0.447 tts_models_fa_custom_glow-tts (234); tts_models_it_mai_male_glow-tts (207); tts_models_zh-CN_baker_tacotron2-DDC-GST (76); tts_models_en_blizzard2013_capacitron-t2-c50 (4)
+       4   456         29      tts_models_fr_mai_tacotron2-DDC   0.289                              tts_models_fr_mai_tacotron2-DDC (132); tts_models_en_ek1_tacotron2 (78); suno_bark-small (55); tts_models_multilingual_multi-dataset_bark (37)
+       0   275         10                tts_models_lv_cv_vits   0.193                                                         tts_models_lv_cv_vits (53); tts_models_en_ljspeech_overflow (42); tts_models_en_ljspeech_vits (40); optispeech (25)
+       2   161          7       tts_models_bn_custom_vits-male   0.783                                 tts_models_bn_custom_vits-male (126); facebook_mms-tts-hun (25); microsoft_speecht5_tts (6); tts_models_multilingual_multi-dataset_bark (1)
+       3   107          8                 facebook_mms-tts-hun   0.710                                                     facebook_mms-tts-hun (76); facebook_mms-tts-deu (16); facebook_mms-tts-swe (6); tts_models_tr_common-voice_glow-tts (4)
+       1    98          4                tts_models_lt_cv_vits   0.918                                                                 tts_models_lt_cv_vits (90); tts_models_ro_cv_vits (4); tts_models_mt_cv_vits (3); tts_models_sl_cv_vits (1)
+
+systems split most / merged most:
+                                       system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                                                                                                                                                      shares_cluster_with
+                                 Metavoice-1B 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                      MeloTTS 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                       e2-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                  OpenVoiceV2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                       f5-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                         facebook_mms-tts-fin 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                         facebook_mms-tts-rus 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        tts_models_ga_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+      tts_models_en_multi-dataset_tortoise-v2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        tts_models_sv_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                         facebook_mms-tts-nld 300       0.997             4         0.003                1 Mars5, MatchaTTS, facebook_mms-tts-swe, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models_bn_custo
+                tts_models_it_mai_female_vits 300       0.997             4         0.003                1 Mars5, MatchaTTS, facebook_mms-tts-nld, facebook_mms-tts-swe, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit
+                     tts_models_fr_css10_vits 300       0.997             2         0.003                1                                     facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_bn_custom_vits-male, tts_models_multilingual_multi-dataset_bark, tts_models_pt_cv_vits
+tts_models_multilingual_multi-dataset_xtts_v2 300       0.997             3         0.003                1                   WhisperSpeech, facebook_mms-tts-deu, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-swe, tts_models_multilingual_multi-dataset_bark, tts_models_tr_common-voice_glow-tts
+                        tts_models_pt_cv_vits 300       0.997             2         0.003                1                                  facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_bn_custom_vits-male, tts_models_fr_css10_vits, tts_models_multilingual_multi-dataset_bark
+
+[DONE] exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model/cluster_hdbscan_all
+[INFO] fit 7200 | tune 3574 (25 systems) | test 10581 (63 systems) | subset flagged
+[none] dim 64 | eval cosine verification EER 40.31% TPR@1%FPR 6.3% TPR@0.1%FPR 1.4%
+[pca] dim 32 | eval cosine verification EER 40.31% TPR@1%FPR 6.0% TPR@0.1%FPR 1.4%
+[lda] dim 23 | eval cosine verification EER 29.35% TPR@1%FPR 16.0% TPR@0.1%FPR 4.2%
+
+[TUNE] top settings on dev (by ari):
+project selection  min_cluster_size  min_samples  n_clusters  n_systems  noise_frac   ari   ami  v_measure  purity_clustered_only
+    lda       eom                10           10           4         25       0.685 0.241 0.206      0.545                  0.539
+    lda       eom                25           10           4         25       0.685 0.241 0.206      0.545                  0.539
+    lda       eom                50           10           4         25       0.685 0.241 0.206      0.545                  0.539
+    lda       eom                10           20           4         25       0.710 0.236 0.195      0.545                  0.554
+    lda       eom                25           20           4         25       0.710 0.236 0.195      0.545                  0.554
+    lda       eom                50           20           4         25       0.710 0.236 0.195      0.545                  0.554
+    lda       eom               100           10           3         25       0.682 0.234 0.194      0.538                  0.485
+    lda      leaf               100           10           3         25       0.682 0.234 0.194      0.538                  0.485
+    lda      leaf               100           20           3         25       0.699 0.233 0.191      0.541                  0.505
+    lda       eom               100           20           3         25       0.699 0.233 0.191      0.541                  0.505
+
+[none] dim 64 | eval cosine verification EER 40.31% TPR@1%FPR 6.3% TPR@0.1%FPR 1.4%
+[pca] dim 32 | eval cosine verification EER 40.31% TPR@1%FPR 6.0% TPR@0.1%FPR 1.4%
+[lda] dim 23 | eval cosine verification EER 29.35% TPR@1%FPR 16.0% TPR@0.1%FPR 4.2%
+
+chosen on dev: {'score': 0.2407172366595662, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 10, 'min_samples': 10}
+EVAL (flagged): n_points 10581 | n_systems 63 | n_clusters 2 | noise_frac 0.362 | ari 0.009 | ami 0.039 | homogeneity 0.386 | completeness 0.405 | v_measure 0.395 | ari_clustered_only 0.000 | purity_clustered_only 0.046
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.004
+  language                  0.001
+
+largest clusters:
+ cluster  size  n_systems                    top_system  purity                                                                                                                                            composition
+       0  6743         56 tts_models_fa_custom_glow-tts   0.044 tts_models_fa_custom_glow-tts (300); tts_models_it_mai_male_glow-tts (299); tts_models_zh-CN_baker_tacotron2-DDC-GST (283); facebook_mms-tts-deu (275)
+       1    10          2                       MeloTTS   0.900                                                                                                                           MeloTTS (9); OpenVoiceV2 (1)
+
+systems split most / merged most:
+                                         system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                                                                                                                                                      shares_cluster_with
+                    tts_models_en_ek1_tacotron2   3       1.000            -1         0.000                0                                                                                                                                                                                                         
+                  tts_models_de_css10_vits-neon   2       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_el_cv_vits   1       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_ga_cv_vits   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_sv_cv_vits   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                tts_models_fr_mai_tacotron2-DDC   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                  tts_models_it_mai_female_vits   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                      tts_models_en_jenny_jenny  25       0.960             0         0.040                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                       tts_models_hu_css10_vits  31       0.935             0         0.065                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                tts_models_en_ljspeech_glow-tts  14       0.857             0         0.143                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                                        MeloTTS 159       0.792             0         0.151                2 Mars5, MatchaTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms-t
+                                          Mars5  39       0.846             0         0.154                1 MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms
+tts_models_multilingual_multi-dataset_xtts_v1.1 300       0.840             0         0.160                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                                         vixTTS  25       0.840             0         0.160                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+           tts_models_en_ljspeech_tacotron2-DCA  37       0.811             0         0.189                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+
+[DONE] exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model/cluster_hdbscan_flagged
+[INFO] fit 7200 | tune 5100 (17 systems) | test 12809 (43 systems) | subset unseen
+[none] dim 64 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[pca] dim 32 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[lda] dim 23 | eval cosine verification EER 24.84% TPR@1%FPR 19.6% TPR@0.1%FPR 5.8%
+
+[TUNE] top settings on dev (by ari):
+project selection  min_cluster_size  min_samples  n_clusters  n_systems  noise_frac   ari   ami  v_measure  purity_clustered_only
+    lda       eom               100            5           5         17       0.674 0.213 0.206      0.530                  0.594
+    lda       eom                50            5           5         17       0.674 0.213 0.206      0.530                  0.594
+    lda       eom                25            5           5         17       0.674 0.213 0.206      0.530                  0.594
+    lda      leaf               100            5           6         17       0.762 0.198 0.192      0.539                  0.853
+    lda       eom                10            5          11         17       0.768 0.187 0.192      0.540                  0.887
+    lda      leaf                10            5          11         17       0.768 0.187 0.192      0.540                  0.887
+    lda      leaf                25            5           7         17       0.780 0.186 0.184      0.538                  0.881
+    lda      leaf                50            5           7         17       0.780 0.186 0.184      0.538                  0.881
+    lda      leaf               100           10           6         17       0.792 0.170 0.173      0.535                  0.888
+    lda      leaf                10           10          10         17       0.806 0.155 0.166      0.535                  0.927
+
+[none] dim 64 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[pca] dim 32 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[lda] dim 23 | eval cosine verification EER 24.84% TPR@1%FPR 19.6% TPR@0.1%FPR 5.8%
+
+chosen on dev: {'score': 0.21345306608926518, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (unseen): n_points 12809 | n_systems 43 | n_clusters 7 | noise_frac 0.878 | ari 0.083 | ami 0.100 | homogeneity 0.960 | completeness 0.411 | v_measure 0.576 | ari_clustered_only 0.482 | purity_clustered_only 0.527
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.702
+  language                  0.668
+
+largest clusters:
+ cluster  size  n_systems                     top_system  purity                                                                                                                                                                 composition
+       6   524          7  tts_models_fa_custom_glow-tts   0.445 tts_models_fa_custom_glow-tts (233); tts_models_it_mai_male_glow-tts (207); tts_models_zh-CN_baker_tacotron2-DDC-GST (77); tts_models_en_blizzard2013_capacitron-t2-c50 (4)
+       5   312          8    tts_models_de_thorsten_vits   0.606                                   tts_models_de_thorsten_vits (189); tts_models_da_cv_vits (50); tts_models_de_thorsten_tacotron2-DCA (31); tts_models_uk_mai_glow-tts (28)
+       3   256         17    tts_models_en_ek1_tacotron2   0.469                                 tts_models_en_ek1_tacotron2 (120); tts_models_multilingual_multi-dataset_bark (36); tts_models_el_cv_vits (15); microsoft_speecht5_tts (15)
+       2   207          7 tts_models_bn_custom_vits-male   0.686                                                      tts_models_bn_custom_vits-male (142); facebook_mms-tts-hun (28); facebook_mms-tts-fin (26); microsoft_speecht5_tts (8)
+       0   128          5          tts_models_lv_cv_vits   0.406                                                         tts_models_lv_cv_vits (52); tts_models_en_ljspeech_overflow (25); optispeech (24); tts_models_en_ljspeech_vits (20)
+       4    76          4           facebook_mms-tts-hun   0.882                                                      facebook_mms-tts-hun (67); facebook_mms-tts-swe (4); tts_models_tr_common-voice_glow-tts (4); facebook_mms-tts-fra (1)
+       1    59          4       tts_models_hu_css10_vits   0.339                                                            tts_models_hu_css10_vits (20); tts_models_ro_cv_vits (20); tts_models_mt_cv_vits (16); tts_models_sl_cv_vits (3)
+
+systems split most / merged most:
+                                      system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                                                                                                                                                      shares_cluster_with
+                                 OpenVoiceV2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                               WhisperSpeech 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                      e2-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                      f5-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        facebook_mms-tts-rus 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                   tts_models_en_jenny_jenny 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                       tts_models_ga_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+     tts_models_en_multi-dataset_tortoise-v2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                       tts_models_sv_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        facebook_mms-tts-nld 300       0.997             3         0.003                1 MatchaTTS, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_bn_custom_vits-male, t
+                       tts_models_pt_cv_vits 300       0.997             2         0.003                1                                      facebook_mms-tts-fin, facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_bn_custom_vits-male, tts_models_multilingual_multi-dataset_bark
+                          parler_tts_mini_v1 300       0.987             3         0.010                2 MatchaTTS, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_bn_custom_vits-male,
+                       tts_models_sl_cv_vits 300       0.990             1         0.010                1                                                                                                                                   tts_models_hu_css10_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits
+tts_models_en_blizzard2013_capacitron-t2-c50 300       0.963             5         0.013                3                  facebook_mms-tts-fra, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_tacotron2-DCA, tts_models_de_thorsten_vits, tts_models_uk_mai_glow-tts
+                        facebook_mms-tts-fra 300       0.983             5         0.013                2 microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_tacotron2-DCA, tts_models_de_thorsten_vits, tts_models_en_blizzard2013_capacitron-t2-c50, tts_models_uk_mai_g
+
+[DONE] exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model/cluster_hdbscan_unseen
+[INFO] cuDNN disabled (DISABLE_CUDNN=1)
+[INFO] win exp/smoke_win_pair-rival_sel-hdb_ari/last.pth -> exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last | device cuda
+[INFO] train: 7200 clips, 24 systems
+[INFO] dev: 12000 clips, 25 systems
+[INFO] eval: 33791 clips, 64 systems
+[INFO] knn dev EER 53.44% -> threshold 1.09076e-05
+[DONE] embeddings in exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last
+[INFO] fit 7200 | tune 7500 (25 systems) | test 18600 (64 systems) | subset all
+[none] dim 64 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.0%
+[pca] dim 32 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.1%
+[lda] dim 23 | eval cosine verification EER 25.54% TPR@1%FPR 18.9% TPR@0.1%FPR 4.5%
+
+[TUNE] top settings on dev (by ari):
+project selection  min_cluster_size  min_samples  n_clusters  n_systems  noise_frac   ari   ami  v_measure  purity_clustered_only
+    lda       eom               100            5           6         25       0.731 0.181 0.187      0.552                  0.547
+    lda       eom                50            5           6         25       0.731 0.181 0.187      0.552                  0.547
+    lda       eom                25            5           6         25       0.731 0.181 0.187      0.552                  0.547
+    lda      leaf               100            5           7         25       0.786 0.167 0.179      0.559                  0.729
+    lda      leaf                25            5           8         25       0.800 0.157 0.172      0.559                  0.740
+    lda      leaf                50            5           8         25       0.800 0.157 0.172      0.559                  0.740
+    lda       eom                10            5          11         25       0.799 0.157 0.174      0.560                  0.760
+    lda      leaf                10            5          11         25       0.799 0.157 0.174      0.560                  0.760
+    lda      leaf                50           10           7         25       0.822 0.132 0.153      0.555                  0.774
+    lda      leaf               100           10           7         25       0.822 0.132 0.153      0.555                  0.774
+
+[none] dim 64 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.0%
+[pca] dim 32 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.1%
+[lda] dim 23 | eval cosine verification EER 25.54% TPR@1%FPR 18.9% TPR@0.1%FPR 4.5%
+
+chosen on dev: {'score': 0.18147844737508428, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (all): n_points 18600 | n_systems 64 | n_clusters 7 | noise_frac 0.882 | ari 0.080 | ami 0.099 | homogeneity 0.956 | completeness 0.434 | v_measure 0.597 | ari_clustered_only 0.390 | purity_clustered_only 0.422
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.667
+  language                  0.666
+
+largest clusters:
+ cluster  size  n_systems                           top_system  purity                                                                                                                                                                 composition
+       6   581         14 tts_models_de_thorsten_tacotron2-DDC   0.375                        tts_models_de_thorsten_tacotron2-DDC (218); tts_models_de_thorsten_vits (216); tts_models_da_cv_vits (51); tts_models_de_thorsten_tacotron2-DCA (39)
+       5   523          6        tts_models_fa_custom_glow-tts   0.447 tts_models_fa_custom_glow-tts (234); tts_models_it_mai_male_glow-tts (207); tts_models_zh-CN_baker_tacotron2-DDC-GST (76); tts_models_en_blizzard2013_capacitron-t2-c50 (4)
+       4   456         29      tts_models_fr_mai_tacotron2-DDC   0.289                              tts_models_fr_mai_tacotron2-DDC (132); tts_models_en_ek1_tacotron2 (78); suno_bark-small (55); tts_models_multilingual_multi-dataset_bark (37)
+       0   275         10                tts_models_lv_cv_vits   0.193                                                         tts_models_lv_cv_vits (53); tts_models_en_ljspeech_overflow (42); tts_models_en_ljspeech_vits (40); optispeech (25)
+       2   161          7       tts_models_bn_custom_vits-male   0.783                                 tts_models_bn_custom_vits-male (126); facebook_mms-tts-hun (25); microsoft_speecht5_tts (6); tts_models_multilingual_multi-dataset_bark (1)
+       3   107          8                 facebook_mms-tts-hun   0.710                                                     facebook_mms-tts-hun (76); facebook_mms-tts-deu (16); facebook_mms-tts-swe (6); tts_models_tr_common-voice_glow-tts (4)
+       1    98          4                tts_models_lt_cv_vits   0.918                                                                 tts_models_lt_cv_vits (90); tts_models_ro_cv_vits (4); tts_models_mt_cv_vits (3); tts_models_sl_cv_vits (1)
+
+systems split most / merged most:
+                                       system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                                                                                                                                                      shares_cluster_with
+                                 Metavoice-1B 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                      MeloTTS 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                       e2-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                  OpenVoiceV2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                       f5-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                         facebook_mms-tts-fin 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                         facebook_mms-tts-rus 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        tts_models_ga_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+      tts_models_en_multi-dataset_tortoise-v2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        tts_models_sv_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                         facebook_mms-tts-nld 300       0.997             4         0.003                1 Mars5, MatchaTTS, facebook_mms-tts-swe, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models_bn_custo
+                tts_models_it_mai_female_vits 300       0.997             4         0.003                1 Mars5, MatchaTTS, facebook_mms-tts-nld, facebook_mms-tts-swe, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit
+                     tts_models_fr_css10_vits 300       0.997             2         0.003                1                                     facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_bn_custom_vits-male, tts_models_multilingual_multi-dataset_bark, tts_models_pt_cv_vits
+tts_models_multilingual_multi-dataset_xtts_v2 300       0.997             3         0.003                1                   WhisperSpeech, facebook_mms-tts-deu, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-swe, tts_models_multilingual_multi-dataset_bark, tts_models_tr_common-voice_glow-tts
+                        tts_models_pt_cv_vits 300       0.997             2         0.003                1                                  facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_bn_custom_vits-male, tts_models_fr_css10_vits, tts_models_multilingual_multi-dataset_bark
+
+[DONE] exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last/cluster_hdbscan_all
+[INFO] fit 7200 | tune 3574 (25 systems) | test 10581 (63 systems) | subset flagged
+[none] dim 64 | eval cosine verification EER 40.31% TPR@1%FPR 6.3% TPR@0.1%FPR 1.4%
+[pca] dim 32 | eval cosine verification EER 40.31% TPR@1%FPR 6.0% TPR@0.1%FPR 1.4%
+[lda] dim 23 | eval cosine verification EER 29.35% TPR@1%FPR 16.0% TPR@0.1%FPR 4.2%
+
+[TUNE] top settings on dev (by ari):
+project selection  min_cluster_size  min_samples  n_clusters  n_systems  noise_frac   ari   ami  v_measure  purity_clustered_only
+    lda       eom                10           10           4         25       0.685 0.241 0.206      0.545                  0.539
+    lda       eom                25           10           4         25       0.685 0.241 0.206      0.545                  0.539
+    lda       eom                50           10           4         25       0.685 0.241 0.206      0.545                  0.539
+    lda       eom                10           20           4         25       0.710 0.236 0.195      0.545                  0.554
+    lda       eom                25           20           4         25       0.710 0.236 0.195      0.545                  0.554
+    lda       eom                50           20           4         25       0.710 0.236 0.195      0.545                  0.554
+    lda       eom               100           10           3         25       0.682 0.234 0.194      0.538                  0.485
+    lda      leaf               100           10           3         25       0.682 0.234 0.194      0.538                  0.485
+    lda      leaf               100           20           3         25       0.699 0.233 0.191      0.541                  0.505
+    lda       eom               100           20           3         25       0.699 0.233 0.191      0.541                  0.505
+
+[none] dim 64 | eval cosine verification EER 40.31% TPR@1%FPR 6.3% TPR@0.1%FPR 1.4%
+[pca] dim 32 | eval cosine verification EER 40.31% TPR@1%FPR 6.0% TPR@0.1%FPR 1.4%
+[lda] dim 23 | eval cosine verification EER 29.35% TPR@1%FPR 16.0% TPR@0.1%FPR 4.2%
+
+chosen on dev: {'score': 0.2407172366595662, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 10, 'min_samples': 10}
+EVAL (flagged): n_points 10581 | n_systems 63 | n_clusters 2 | noise_frac 0.362 | ari 0.009 | ami 0.039 | homogeneity 0.386 | completeness 0.405 | v_measure 0.395 | ari_clustered_only 0.000 | purity_clustered_only 0.046
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.004
+  language                  0.001
+
+largest clusters:
+ cluster  size  n_systems                    top_system  purity                                                                                                                                            composition
+       0  6743         56 tts_models_fa_custom_glow-tts   0.044 tts_models_fa_custom_glow-tts (300); tts_models_it_mai_male_glow-tts (299); tts_models_zh-CN_baker_tacotron2-DDC-GST (283); facebook_mms-tts-deu (275)
+       1    10          2                       MeloTTS   0.900                                                                                                                           MeloTTS (9); OpenVoiceV2 (1)
+
+systems split most / merged most:
+                                         system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                                                                                                                                                      shares_cluster_with
+                    tts_models_en_ek1_tacotron2   3       1.000            -1         0.000                0                                                                                                                                                                                                         
+                  tts_models_de_css10_vits-neon   2       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_el_cv_vits   1       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_ga_cv_vits   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_sv_cv_vits   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                tts_models_fr_mai_tacotron2-DDC   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                  tts_models_it_mai_female_vits   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                      tts_models_en_jenny_jenny  25       0.960             0         0.040                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                       tts_models_hu_css10_vits  31       0.935             0         0.065                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                tts_models_en_ljspeech_glow-tts  14       0.857             0         0.143                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                                        MeloTTS 159       0.792             0         0.151                2 Mars5, MatchaTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms-t
+                                          Mars5  39       0.846             0         0.154                1 MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms
+tts_models_multilingual_multi-dataset_xtts_v1.1 300       0.840             0         0.160                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+                                         vixTTS  25       0.840             0         0.160                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+           tts_models_en_ljspeech_tacotron2-DCA  37       0.811             0         0.189                1 Mars5, MatchaTTS, MeloTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, faceb
+
+[DONE] exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last/cluster_hdbscan_flagged
+[INFO] fit 7200 | tune 5100 (17 systems) | test 12809 (43 systems) | subset unseen
+[none] dim 64 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[pca] dim 32 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[lda] dim 23 | eval cosine verification EER 24.84% TPR@1%FPR 19.6% TPR@0.1%FPR 5.8%
+
+[TUNE] top settings on dev (by ari):
+project selection  min_cluster_size  min_samples  n_clusters  n_systems  noise_frac   ari   ami  v_measure  purity_clustered_only
+    lda       eom               100            5           5         17       0.674 0.213 0.206      0.530                  0.594
+    lda       eom                50            5           5         17       0.674 0.213 0.206      0.530                  0.594
+    lda       eom                25            5           5         17       0.674 0.213 0.206      0.530                  0.594
+    lda      leaf               100            5           6         17       0.762 0.198 0.192      0.539                  0.853
+    lda       eom                10            5          11         17       0.768 0.187 0.192      0.540                  0.887
+    lda      leaf                10            5          11         17       0.768 0.187 0.192      0.540                  0.887
+    lda      leaf                25            5           7         17       0.780 0.186 0.184      0.538                  0.881
+    lda      leaf                50            5           7         17       0.780 0.186 0.184      0.538                  0.881
+    lda      leaf               100           10           6         17       0.792 0.170 0.173      0.535                  0.888
+    lda      leaf                10           10          10         17       0.806 0.155 0.166      0.535                  0.927
+
+[none] dim 64 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[pca] dim 32 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+[lda] dim 23 | eval cosine verification EER 24.84% TPR@1%FPR 19.6% TPR@0.1%FPR 5.8%
+
+chosen on dev: {'score': 0.21345306608926518, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (unseen): n_points 12809 | n_systems 43 | n_clusters 7 | noise_frac 0.878 | ari 0.083 | ami 0.100 | homogeneity 0.960 | completeness 0.411 | v_measure 0.576 | ari_clustered_only 0.482 | purity_clustered_only 0.527
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.702
+  language                  0.668
+
+largest clusters:
+ cluster  size  n_systems                     top_system  purity                                                                                                                                                                 composition
+       6   524          7  tts_models_fa_custom_glow-tts   0.445 tts_models_fa_custom_glow-tts (233); tts_models_it_mai_male_glow-tts (207); tts_models_zh-CN_baker_tacotron2-DDC-GST (77); tts_models_en_blizzard2013_capacitron-t2-c50 (4)
+       5   312          8    tts_models_de_thorsten_vits   0.606                                   tts_models_de_thorsten_vits (189); tts_models_da_cv_vits (50); tts_models_de_thorsten_tacotron2-DCA (31); tts_models_uk_mai_glow-tts (28)
+       3   256         17    tts_models_en_ek1_tacotron2   0.469                                 tts_models_en_ek1_tacotron2 (120); tts_models_multilingual_multi-dataset_bark (36); tts_models_el_cv_vits (15); microsoft_speecht5_tts (15)
+       2   207          7 tts_models_bn_custom_vits-male   0.686                                                      tts_models_bn_custom_vits-male (142); facebook_mms-tts-hun (28); facebook_mms-tts-fin (26); microsoft_speecht5_tts (8)
+       0   128          5          tts_models_lv_cv_vits   0.406                                                         tts_models_lv_cv_vits (52); tts_models_en_ljspeech_overflow (25); optispeech (24); tts_models_en_ljspeech_vits (20)
+       4    76          4           facebook_mms-tts-hun   0.882                                                      facebook_mms-tts-hun (67); facebook_mms-tts-swe (4); tts_models_tr_common-voice_glow-tts (4); facebook_mms-tts-fra (1)
+       1    59          4       tts_models_hu_css10_vits   0.339                                                            tts_models_hu_css10_vits (20); tts_models_ro_cv_vits (20); tts_models_mt_cv_vits (16); tts_models_sl_cv_vits (3)
+
+systems split most / merged most:
+                                      system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                                                                                                                                                      shares_cluster_with
+                                 OpenVoiceV2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                               WhisperSpeech 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                      e2-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                      f5-tts 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        facebook_mms-tts-rus 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                   tts_models_en_jenny_jenny 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                       tts_models_ga_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+     tts_models_en_multi-dataset_tortoise-v2 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                       tts_models_sv_cv_vits 300       1.000            -1         0.000                0                                                                                                                                                                                                         
+                        facebook_mms-tts-nld 300       0.997             3         0.003                1 MatchaTTS, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_bn_custom_vits-male, t
+                       tts_models_pt_cv_vits 300       0.997             2         0.003                1                                      facebook_mms-tts-fin, facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_bn_custom_vits-male, tts_models_multilingual_multi-dataset_bark
+                          parler_tts_mini_v1 300       0.987             3         0.010                2 MatchaTTS, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_bn_custom_vits-male,
+                       tts_models_sl_cv_vits 300       0.990             1         0.010                1                                                                                                                                   tts_models_hu_css10_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits
+tts_models_en_blizzard2013_capacitron-t2-c50 300       0.963             5         0.013                3                  facebook_mms-tts-fra, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_tacotron2-DCA, tts_models_de_thorsten_vits, tts_models_uk_mai_glow-tts
+                        facebook_mms-tts-fra 300       0.983             5         0.013                2 microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_tacotron2-DCA, tts_models_de_thorsten_vits, tts_models_en_blizzard2013_capacitron-t2-c50, tts_models_uk_mai_g
+
+[DONE] exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last/cluster_hdbscan_unseen
+
+================ SUMMARY ================
+--- exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model/cluster_hdbscan_all/report.txt
+[none] dim 64 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.0%
+chosen on dev: {'score': 0.18147844737508428, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (all): n_points 18600 | n_systems 64 | n_clusters 7 | noise_frac 0.882 | ari 0.080 | ami 0.099 | homogeneity 0.956 | completeness 0.434 | v_measure 0.597 | ari_clustered_only 0.390 | purity_clustered_only 0.422
+--- exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model/cluster_hdbscan_flagged/report.txt
+[none] dim 64 | eval cosine verification EER 40.31% TPR@1%FPR 6.3% TPR@0.1%FPR 1.4%
+chosen on dev: {'score': 0.2407172366595662, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 10, 'min_samples': 10}
+EVAL (flagged): n_points 10581 | n_systems 63 | n_clusters 2 | noise_frac 0.362 | ari 0.009 | ami 0.039 | homogeneity 0.386 | completeness 0.405 | v_measure 0.395 | ari_clustered_only 0.000 | purity_clustered_only 0.046
+--- exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/best_model/cluster_hdbscan_unseen/report.txt
+[none] dim 64 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+chosen on dev: {'score': 0.21345306608926518, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (unseen): n_points 12809 | n_systems 43 | n_clusters 7 | noise_frac 0.878 | ari 0.083 | ami 0.100 | homogeneity 0.960 | completeness 0.411 | v_measure 0.576 | ari_clustered_only 0.482 | purity_clustered_only 0.527
+--- exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last/cluster_hdbscan_all/report.txt
+[none] dim 64 | eval cosine verification EER 31.78% TPR@1%FPR 6.9% TPR@0.1%FPR 1.0%
+chosen on dev: {'score': 0.18147844737508428, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (all): n_points 18600 | n_systems 64 | n_clusters 7 | noise_frac 0.882 | ari 0.080 | ami 0.099 | homogeneity 0.956 | completeness 0.434 | v_measure 0.597 | ari_clustered_only 0.390 | purity_clustered_only 0.422
+--- exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last/cluster_hdbscan_flagged/report.txt
+[none] dim 64 | eval cosine verification EER 40.31% TPR@1%FPR 6.3% TPR@0.1%FPR 1.4%
+chosen on dev: {'score': 0.2407172366595662, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 10, 'min_samples': 10}
+EVAL (flagged): n_points 10581 | n_systems 63 | n_clusters 2 | noise_frac 0.362 | ari 0.009 | ami 0.039 | homogeneity 0.386 | completeness 0.405 | v_measure 0.395 | ari_clustered_only 0.000 | purity_clustered_only 0.046
+--- exp/smoke_win_pair-rival_sel-hdb_ari/embeddings/last/cluster_hdbscan_unseen/report.txt
+[none] dim 64 | eval cosine verification EER 30.75% TPR@1%FPR 9.4% TPR@0.1%FPR 1.6%
+chosen on dev: {'score': 0.21345306608926518, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (unseen): n_points 12809 | n_systems 43 | n_clusters 7 | noise_frac 0.878 | ari 0.083 | ami 0.100 | homogeneity 0.960 | completeness 0.411 | v_measure 0.576 | ari_clustered_only 0.482 | purity_clustered_only 0.527

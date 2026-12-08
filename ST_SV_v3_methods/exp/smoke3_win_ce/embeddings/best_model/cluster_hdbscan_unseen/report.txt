@@ -1,0 +1,43 @@
+[none] dim 64 | eval cosine verification EER 32.05% TPR@1%FPR 7.7% TPR@0.1%FPR 1.2%
+[pca] dim 32 | eval cosine verification EER 32.05% TPR@1%FPR 7.7% TPR@0.1%FPR 1.2%
+[lda] dim 23 | eval cosine verification EER 24.39% TPR@1%FPR 21.8% TPR@0.1%FPR 6.7%
+
+chosen on dev: {'score': 0.16872141884709663, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 25, 'min_samples': 5}
+EVAL (unseen): n_points 12809 | n_systems 43 | n_clusters 13 | noise_frac 0.888 | ari 0.084 | ami 0.102 | homogeneity 0.975 | completeness 0.413 | v_measure 0.580 | ari_clustered_only 0.557 | purity_clustered_only 0.662
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  system                    0.810
+  language                  0.768
+
+largest clusters:
+ cluster  size  n_systems                               top_system  purity                                                                                                                                              composition
+       9   559          6            tts_models_fa_custom_glow-tts   0.488 tts_models_fa_custom_glow-tts (273); tts_models_it_mai_male_glow-tts (242); tts_models_da_cv_vits (36); tts_models_en_blizzard2013_capacitron-t2-c50 (6)
+      12   250         19              tts_models_en_ek1_tacotron2   0.380      tts_models_en_ek1_tacotron2 (95); tts_models_multilingual_multi-dataset_bark (38); tts_models_bn_custom_vits-male (24); microsoft_speecht5_tts (17)
+      10   141          1 tts_models_zh-CN_baker_tacotron2-DDC-GST   1.000                                                                                                           tts_models_zh-CN_baker_tacotron2-DDC-GST (141)
+      11    80          2              tts_models_de_thorsten_vits   0.875                                                                              tts_models_de_thorsten_vits (70); tts_models_de_thorsten_tacotron2-DCA (10)
+       8    57          3                     facebook_mms-tts-hun   0.895                                                                              facebook_mms-tts-hun (51); facebook_mms-tts-swe (5); parler_tts_mini_v1 (1)
+       5    51          2                     facebook_mms-tts-fin   0.980                                                                                            facebook_mms-tts-fin (50); tts_models_bn_custom_vits-male (1)
+       1    49          2                tts_models_en_jenny_jenny   0.878                                                                                     tts_models_en_jenny_jenny (43); tts_models_bn_custom_vits-female (6)
+       2    49          1                    tts_models_sv_cv_vits   1.000                                                                                                                               tts_models_sv_cv_vits (49)
+       6    44          4                    tts_models_mt_cv_vits   0.750                                               tts_models_mt_cv_vits (33); tts_models_bg_cv_vits (8); tts_models_ro_cv_vits (2); facebook_mms-tts-nld (1)
+       4    43          1                 tts_models_hu_css10_vits   1.000                                                                                                                            tts_models_hu_css10_vits (43)
+       3    40          2                    tts_models_lv_cv_vits   0.925                                                                                          tts_models_lv_cv_vits (37); tts_models_en_ljspeech_overflow (3)
+       0    35          4                               optispeech   0.857                                                 optispeech (30); tts_models_en_ljspeech_overflow (2); tts_models_en_ljspeech_vits (2); WhisperSpeech (1)
+       7    32          1               tts_models_uk_mai_glow-tts   1.000                                                                                                                          tts_models_uk_mai_glow-tts (32)
+
+systems split most / merged most:
+                                 system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                      shares_cluster_with
+                            OpenVoiceV2 300       1.000            -1         0.000                0                                                                         
+                                 e2-tts 300       1.000            -1         0.000                0                                                                         
+                   facebook_mms-tts-fra 300       1.000            -1         0.000                0                                                                         
+                                 f5-tts 300       1.000            -1         0.000                0                                                                         
+                   facebook_mms-tts-rus 300       1.000            -1         0.000                0                                                                         
+tts_models_en_multi-dataset_tortoise-v2 300       1.000            -1         0.000                0                                                                         
+        tts_models_en_ljspeech_glow-tts 300       1.000            -1         0.000                0                                                                         
+                  tts_models_sl_cv_vits 300       1.000            -1         0.000                0                                                                         
+                  tts_models_pt_cv_vits 300       1.000            -1         0.000                0                                                                         
+    tts_models_tr_common-voice_glow-tts 300       1.000            -1         0.000                0                                                                         
+                   facebook_mms-tts-nld 300       0.993             6         0.003                2      tts_models_bg_cv_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits
+                          WhisperSpeech 300       0.997             0         0.003                1 optispeech, tts_models_en_ljspeech_overflow, tts_models_en_ljspeech_vits
+                  tts_models_ro_cv_vits 300       0.993             6         0.007                1       facebook_mms-tts-nld, tts_models_bg_cv_vits, tts_models_mt_cv_vits
+        tts_models_en_ljspeech_overflow 300       0.983             3         0.010                2                                                    tts_models_lv_cv_vits
+            tts_models_en_ljspeech_vits 209       0.990             0         0.010                1               WhisperSpeech, optispeech, tts_models_en_ljspeech_overflow

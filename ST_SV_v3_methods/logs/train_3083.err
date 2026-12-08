@@ -1,0 +1,30 @@
+Epoch [1/1] pair-rival:   0%|          | 0/15 [00:00<?, ?it/s]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:00<?, ?it/s, loss=0.8182, pair_acc=52.08]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:01<?, ?it/s, loss=0.8404, pair_acc=54.17]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:01<?, ?it/s, loss=0.8408, pair_acc=51.39]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:01<?, ?it/s, loss=0.8294, pair_acc=51.56]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:02<?, ?it/s, loss=0.8370, pair_acc=50.42]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:02<?, ?it/s, loss=0.8416, pair_acc=50.52]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:02<?, ?it/s, loss=0.8392, pair_acc=50.89]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:03<?, ?it/s, loss=0.8303, pair_acc=51.43]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:03<?, ?it/s, loss=0.8267, pair_acc=51.39]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:03<?, ?it/s, loss=0.8241, pair_acc=51.56]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:04<?, ?it/s, loss=0.8231, pair_acc=51.33]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:04<?, ?it/s, loss=0.8256, pair_acc=51.48]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:04<?, ?it/s, loss=0.8252, pair_acc=51.36]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:05<?, ?it/s, loss=0.8254, pair_acc=51.26]Epoch [1/1] pair-rival:   0%|          | 0/15 [00:05<?, ?it/s, loss=0.8184, pair_acc=51.60]Epoch [1/1] pair-rival: 100%|██████████| 15/15 [00:05<00:00,  2.72it/s, loss=0.8184, pair_acc=51.60]
+Reference (train):   0%|          | 0/8 [00:00<?, ?it/s]Reference (train): 100%|██████████| 8/8 [00:01<00:00,  4.69it/s]
+Dev 1:   0%|          | 0/8 [00:00<?, ?it/s]Dev 1: 100%|██████████| 8/8 [00:01<00:00,  4.18it/s]
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+/apps/compilers/anaconda3-2025-12-2/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:50: UserWarning: The number of unique classes is greater than 50% of the number of samples. `y` could represent a regression problem, not a classification problem.
+  type_pred = type_of_target(labels_pred)
+train (detector):   0%|          | 0/868 [00:00<?, ?it/s]train (detector):  36%|███▌      | 313/868 [01:00<01:46,  5.21it/s]train (detector):  36%|███▌      | 313/868 [01:20<01:46,  5.21it/s]train (detector):  72%|███████▏  | 628/868 [02:00<00:45,  5.23it/s]train (detector):  72%|███████▏  | 628/868 [02:20<00:45,  5.23it/s]train (detector): 100%|██████████| 868/868 [02:45<00:00,  5.24it/s]
+dev:   0%|          | 0/8 [00:00<?, ?it/s]dev: 100%|██████████| 8/8 [00:01<00:00,  4.24it/s]
+eval:   0%|          | 0/20 [00:00<?, ?it/s]eval: 100%|██████████| 20/20 [00:04<00:00,  4.89it/s]

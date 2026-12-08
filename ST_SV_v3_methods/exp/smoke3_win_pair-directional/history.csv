@@ -1,0 +1,2 @@
+epoch,lr,train_loss,train_acc,val_loss,known_acc,ood_eer,ood_auroc,ood_acc,open_set_acc,threshold,sv_eer,sv_tpr1,sv_tpr01,hdb_ari,hdb_ami,hdb_noise,hdb_purity,hdb_clusters,hdb_setting,margin,minutes,saved_best
+1,0.0001,1.519227115313212,57.77777777777778,3.1770739555358887,20.0,52.57352941176471,46.62224264705882,47.4,33.6,2.6226043701171875e-05,34.53391318057945,7.698218872373573,1.2790012211040465,0.0919909233036145,0.14733047011371958,0.812,0.5,5,lda/leaf/mcs10/ms5,0.0,0.13,1

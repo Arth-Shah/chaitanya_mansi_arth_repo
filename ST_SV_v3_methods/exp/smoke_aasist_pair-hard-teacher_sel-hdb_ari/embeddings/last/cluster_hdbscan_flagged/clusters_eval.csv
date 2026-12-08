@@ -1,0 +1,3 @@
+cluster,size,n_systems,top_system,purity,composition
+0,6341,51,tts_models_fa_custom_glow-tts,0.047,tts_models_fa_custom_glow-tts (298); tts_models_it_mai_male_glow-tts (297); facebook_mms-tts-deu (279); facebook_mms-tts-swe (275)
+1,29,1,tts_models_zh-CN_baker_tacotron2-DDC-GST,1.0,tts_models_zh-CN_baker_tacotron2-DDC-GST (29)

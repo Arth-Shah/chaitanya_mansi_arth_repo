@@ -1,0 +1,9 @@
+cluster,size,n_systems,top_system,purity,composition
+7,641,9,tts_models_de_thorsten_vits,0.423,tts_models_de_thorsten_vits (271); tts_models_de_thorsten_tacotron2-DCA (166); tts_models_uk_mai_glow-tts (121); tts_models_da_cv_vits (32)
+5,300,6,tts_models_fa_custom_glow-tts,0.683,tts_models_fa_custom_glow-tts (205); tts_models_it_mai_male_glow-tts (68); facebook_mms-tts-hun (17); facebook_mms-tts-swe (6)
+6,258,16,tts_models_en_ek1_tacotron2,0.457,tts_models_en_ek1_tacotron2 (118); tts_models_bn_custom_vits-male (35); tts_models_multilingual_multi-dataset_bark (33); tts_models_bn_custom_vits-female (15)
+0,86,4,tts_models_ro_cv_vits,0.581,tts_models_ro_cv_vits (50); tts_models_sl_cv_vits (24); tts_models_mt_cv_vits (10); tts_models_lv_cv_vits (2)
+4,72,6,tts_models_el_cv_vits,0.764,tts_models_el_cv_vits (55); tts_models_hu_css10_vits (11); tts_models_multilingual_multi-dataset_bark (2); tts_models_bn_custom_vits-female (2)
+1,47,3,tts_models_en_ljspeech_overflow,0.638,tts_models_en_ljspeech_overflow (30); tts_models_en_ljspeech_vits (16); tts_models_lv_cv_vits (1)
+2,37,2,tts_models_en_ljspeech_glow-tts,0.973,tts_models_en_ljspeech_glow-tts (36); tts_models_en_jenny_jenny (1)
+3,30,1,tts_models_en_jenny_jenny,1.0,tts_models_en_jenny_jenny (30)

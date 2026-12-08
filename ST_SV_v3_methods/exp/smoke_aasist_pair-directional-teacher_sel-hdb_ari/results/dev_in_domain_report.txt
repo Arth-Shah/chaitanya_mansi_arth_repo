@@ -1,0 +1,24 @@
+                                                 precision    recall  f1-score   support
+
+                                        MeloTTS     0.0000    0.0000    0.0000         0
+                                   Metavoice-1B     0.0000    0.0000    0.0000         0
+                           facebook_mms-tts-deu     0.0000    0.0000    0.0000         0
+                                    griffin_lim     0.0000    0.0000    0.0000        20
+                  tts_models_de_css10_vits-neon     0.0000    0.0000    0.0000         0
+              tts_models_en_ljspeech_fast_pitch     0.0000    0.0000    0.0000        20
+           tts_models_en_ljspeech_speedy-speech     0.5000    0.0500    0.0909        20
+           tts_models_en_ljspeech_tacotron2-DCA     0.0000    0.0000    0.0000         0
+           tts_models_en_ljspeech_tacotron2-DDC     0.0000    0.0000    0.0000         0
+        tts_models_en_ljspeech_tacotron2-DDC_ph     0.0000    0.0000    0.0000         0
+              tts_models_en_ljspeech_vits--neon     0.5000    0.3000    0.3750        20
+              tts_models_it_mai_female_glow-tts     1.0000    0.4500    0.6207        20
+                  tts_models_it_mai_female_vits     0.0000    0.0000    0.0000         0
+                    tts_models_it_mai_male_vits     0.0000    0.0000    0.0000         0
+                          tts_models_lt_cv_vits     0.0000    0.0000    0.0000         0
+tts_models_multilingual_multi-dataset_xtts_v1.1     0.0000    0.0000    0.0000        20
+  tts_models_multilingual_multi-dataset_xtts_v2     0.6364    0.3500    0.4516        20
+                                         vixTTS     0.0000    0.0000    0.0000        20
+
+                                       accuracy                         0.1437       160
+                                      macro avg     0.1465    0.0639    0.0855       160
+                                   weighted avg     0.3295    0.1437    0.1923       160

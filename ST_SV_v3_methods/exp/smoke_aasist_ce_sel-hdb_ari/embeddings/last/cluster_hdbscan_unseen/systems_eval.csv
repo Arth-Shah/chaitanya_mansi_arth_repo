@@ -1,0 +1,44 @@
+system,n,noise_frac,main_cluster,frac_in_main,n_clusters_used,shares_cluster_with
+facebook_mms-tts-rus,300,1.0,-1,0.0,0,
+tts_models_pt_cv_vits,300,1.0,-1,0.0,0,
+tts_models_tr_common-voice_glow-tts,300,1.0,-1,0.0,0,
+e2-tts,300,0.993,0,0.003,2,"MatchaTTS, facebook_mms-tts-fin, facebook_mms-tts-nld, tts_models_lv_cv_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits, tts_models_sl_cv_vits"
+tts_models_en_multi-dataset_tortoise-v2,300,0.997,1,0.003,1,"f5-tts, parler_tts_large_v1, tts_models_it_mai_male_glow-tts, tts_models_zh-CN_baker_tacotron2-DDC-GST"
+WhisperSpeech,300,0.993,5,0.003,2,"MatchaTTS, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_"
+f5-tts,300,0.997,1,0.003,1,"parler_tts_large_v1, tts_models_en_multi-dataset_tortoise-v2, tts_models_it_mai_male_glow-tts, tts_models_zh-CN_baker_tacotron2-DDC-GST"
+tts_models_en_blizzard2013_capacitron-t2-c50,300,0.987,5,0.007,3,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+facebook_mms-tts-fin,300,0.99,0,0.01,1,"MatchaTTS, e2-tts, facebook_mms-tts-nld, tts_models_lv_cv_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits, tts_models_sl_cv_vits"
+parler_tts_mini_v1,300,0.987,5,0.01,2,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_bn_cu"
+facebook_mms-tts-nld,300,0.987,0,0.01,2,"MatchaTTS, e2-tts, facebook_mms-tts-fin, tts_models_lv_cv_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits, tts_models_sl_cv_vits"
+tts_models_sv_cv_vits,300,0.983,5,0.017,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+OpenVoiceV2,300,0.98,8,0.02,1,"MatchaTTS, WhisperSpeech, e2-tts, facebook_mms-tts-fra, facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_tacotron2-DCA, tts_models_de_th"
+parler_tts_large_v1,300,0.97,5,0.023,3,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_bn_cus"
+optispeech,300,0.97,5,0.03,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_mode"
+facebook_mms-tts-fra,300,0.947,8,0.053,1,"MatchaTTS, OpenVoiceV2, WhisperSpeech, e2-tts, facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_tacotron2-DCA, tts_models_de_thorsten_vi"
+microsoft_speecht5_tts,300,0.903,5,0.053,2,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_models_bn_custom"
+tts_models_en_ljspeech_vits,209,0.943,3,0.053,2,"tts_models_en_ljspeech_overflow, tts_models_lv_cv_vits"
+tts_models_lv_cv_vits,300,0.937,3,0.06,2,"tts_models_en_ljspeech_overflow, tts_models_en_ljspeech_vits"
+tts_models_mt_cv_vits,300,0.94,0,0.06,1,"MatchaTTS, e2-tts, facebook_mms-tts-fin, facebook_mms-tts-nld, tts_models_lv_cv_vits, tts_models_ro_cv_vits, tts_models_sl_cv_vits"
+tts_models_bg_cv_vits,300,0.94,5,0.06,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bn_custom_vits-female, tts_models_bn_custo"
+tts_models_sl_cv_vits,300,0.917,0,0.083,1,"MatchaTTS, e2-tts, facebook_mms-tts-fin, facebook_mms-tts-nld, tts_models_lv_cv_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits"
+MatchaTTS,300,0.9,5,0.093,3,"WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-female, tts_mod"
+tts_models_bn_custom_vits-female,300,0.897,5,0.103,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-male"
+tts_models_da_cv_vits,300,0.88,9,0.117,2,tts_models_uk_mai_glow-tts
+tts_models_it_mai_male_glow-tts,300,0.86,6,0.123,2,"parler_tts_mini_v1, tts_models_en_blizzard2013_capacitron-t2-c50, tts_models_fa_custom_glow-tts"
+tts_models_en_ljspeech_overflow,300,0.857,3,0.137,2,"tts_models_en_ljspeech_vits, tts_models_lv_cv_vits"
+facebook_mms-tts-swe,300,0.837,7,0.16,2,facebook_mms-tts-hun
+tts_models_hu_css10_vits,300,0.83,5,0.17,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+tts_models_multilingual_multi-dataset_bark,300,0.82,5,0.18,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+tts_models_bn_custom_vits-male,300,0.813,5,0.187,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+tts_models_en_ljspeech_glow-tts,300,0.81,2,0.19,1,"tts_models_en_ljspeech_overflow, tts_models_en_ljspeech_vits"
+facebook_mms-tts-hun,300,0.717,7,0.197,2,facebook_mms-tts-swe
+tts_models_ga_cv_vits,300,0.8,5,0.2,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+tts_models_en_jenny_jenny,300,0.73,4,0.27,1,
+tts_models_el_cv_vits,300,0.727,5,0.273,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+tts_models_ro_cv_vits,300,0.67,0,0.33,1,"MatchaTTS, e2-tts, facebook_mms-tts-fin, facebook_mms-tts-nld, tts_models_lv_cv_vits, tts_models_mt_cv_vits, tts_models_sl_cv_vits"
+tts_models_uk_mai_glow-tts,300,0.653,9,0.347,1,tts_models_da_cv_vits
+tts_models_zh-CN_baker_tacotron2-DDC-GST,300,0.64,1,0.357,2,"f5-tts, parler_tts_large_v1, tts_models_en_multi-dataset_tortoise-v2, tts_models_it_mai_male_glow-tts"
+tts_models_fa_custom_glow-tts,300,0.633,6,0.367,1,"parler_tts_mini_v1, tts_models_en_blizzard2013_capacitron-t2-c50, tts_models_it_mai_male_glow-tts"
+tts_models_de_thorsten_tacotron2-DCA,300,0.55,8,0.41,2,"MatchaTTS, OpenVoiceV2, WhisperSpeech, e2-tts, facebook_mms-tts-fra, facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_vits, tts_models_e"
+tts_models_en_ek1_tacotron2,300,0.393,5,0.607,1,"MatchaTTS, WhisperSpeech, facebook_mms-tts-nld, facebook_mms-tts-swe, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, tts_models_bg_cv_vits, tts_models_bn_custom_vits-fema"
+tts_models_de_thorsten_vits,300,0.077,8,0.923,1,"MatchaTTS, OpenVoiceV2, WhisperSpeech, e2-tts, facebook_mms-tts-fra, facebook_mms-tts-hun, microsoft_speecht5_tts, parler_tts_large_v1, tts_models_da_cv_vits, tts_models_de_thorsten_tacotron2-DCA, tts"

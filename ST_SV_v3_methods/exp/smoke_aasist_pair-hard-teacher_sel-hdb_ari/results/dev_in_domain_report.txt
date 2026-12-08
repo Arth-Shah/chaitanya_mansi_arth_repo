@@ -1,0 +1,25 @@
+                                                 precision    recall  f1-score   support
+
+                                          Mars5     0.0000    0.0000    0.0000         0
+                           facebook_mms-tts-deu     0.0000    0.0000    0.0000         0
+                                    griffin_lim     0.0909    0.0500    0.0645        20
+                                      suno_bark     0.0000    0.0000    0.0000         0
+                                suno_bark-small     0.0000    0.0000    0.0000         0
+                  tts_models_de_css10_vits-neon     0.0000    0.0000    0.0000         0
+           tts_models_de_thorsten_tacotron2-DDC     0.0000    0.0000    0.0000         0
+              tts_models_en_ljspeech_fast_pitch     0.0000    0.0000    0.0000        20
+           tts_models_en_ljspeech_speedy-speech     0.0000    0.0000    0.0000        20
+              tts_models_en_ljspeech_vits--neon     0.3889    0.7000    0.5000        20
+                       tts_models_fr_css10_vits     0.0000    0.0000    0.0000         0
+                tts_models_fr_mai_tacotron2-DDC     0.0000    0.0000    0.0000         0
+              tts_models_it_mai_female_glow-tts     0.8500    0.8500    0.8500        20
+                  tts_models_it_mai_female_vits     0.0000    0.0000    0.0000         0
+                    tts_models_it_mai_male_vits     0.0000    0.0000    0.0000         0
+                          tts_models_lt_cv_vits     0.0000    0.0000    0.0000         0
+tts_models_multilingual_multi-dataset_xtts_v1.1     0.0000    0.0000    0.0000        20
+  tts_models_multilingual_multi-dataset_xtts_v2     0.6667    0.1000    0.1739        20
+                                         vixTTS     0.1667    0.0500    0.0769        20
+
+                                       accuracy                         0.2188       160
+                                      macro avg     0.1138    0.0921    0.0877       160
+                                   weighted avg     0.2704    0.2188    0.2082       160

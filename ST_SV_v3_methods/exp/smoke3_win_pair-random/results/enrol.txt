@@ -1,0 +1,10 @@
+Claim-based enrolment: every generator = claim, R enrolled clips, score = max cosine
+
+DEV all        R=1 | 25 claims | EER 39.35±0.79 | nDCF0.01 0.997 | TPR@0.01%FPR 0.4 | TPR@0.1%FPR 1.8 | TPR@1%FPR 7.3  (mean±std over 5 enrolment draws)
+DEV unseen     R=1 | 17 claims | EER 38.13±1.01 | nDCF0.01 0.993 | TPR@0.01%FPR 0.7 | TPR@0.1%FPR 2.3 | TPR@1%FPR 7.6  (mean±std over 5 enrolment draws)
+DEV all        R=5 | 25 claims | EER 35.93±0.84 | nDCF0.01 0.997 | TPR@0.01%FPR 0.4 | TPR@0.1%FPR 3.1 | TPR@1%FPR 9.6  (mean±std over 5 enrolment draws)
+DEV unseen     R=5 | 17 claims | EER 36.29±0.56 | nDCF0.01 0.992 | TPR@0.01%FPR 0.8 | TPR@0.1%FPR 4.4 | TPR@1%FPR 11.3  (mean±std over 5 enrolment draws)
+EVAL all       R=1 | 64 claims | EER 35.88±0.48 | nDCF0.01 0.999 | TPR@0.01%FPR 0.3 | TPR@0.1%FPR 1.2 | TPR@1%FPR 6.0  (mean±std over 5 enrolment draws)
+EVAL unseen    R=1 | 43 claims | EER 33.98±0.90 | nDCF0.01 0.998 | TPR@0.01%FPR 0.4 | TPR@0.1%FPR 1.3 | TPR@1%FPR 6.5  (mean±std over 5 enrolment draws)
+EVAL all       R=5 | 64 claims | EER 32.36±0.60 | nDCF0.01 0.999 | TPR@0.01%FPR 0.2 | TPR@0.1%FPR 1.3 | TPR@1%FPR 6.8  (mean±std over 5 enrolment draws)
+EVAL unseen    R=5 | 43 claims | EER 30.87±0.50 | nDCF0.01 0.999 | TPR@0.01%FPR 0.5 | TPR@0.1%FPR 2.3 | TPR@1%FPR 7.8  (mean±std over 5 enrolment draws)

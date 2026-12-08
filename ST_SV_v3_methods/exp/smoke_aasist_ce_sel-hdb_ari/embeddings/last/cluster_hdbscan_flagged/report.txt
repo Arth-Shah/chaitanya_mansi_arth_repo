@@ -1,0 +1,32 @@
+[none] dim 160 | eval cosine verification EER 39.42% TPR@1%FPR 11.0% TPR@0.1%FPR 3.2%
+[pca] dim 32 | eval cosine verification EER 39.50% TPR@1%FPR 10.7% TPR@0.1%FPR 3.2%
+[lda] dim 23 | eval cosine verification EER 28.17% TPR@1%FPR 19.3% TPR@0.1%FPR 6.9%
+
+chosen on dev: {'score': 0.20164530037244977, 'project': 'lda', 'selection': 'eom', 'min_cluster_size': 100, 'min_samples': 5}
+EVAL (flagged): n_points 10349 | n_systems 61 | n_clusters 2 | noise_frac 0.587 | ari 0.024 | ami 0.063 | homogeneity 0.631 | completeness 0.410 | v_measure 0.497 | ari_clustered_only 0.004 | purity_clustered_only 0.089
+NMI between clusters and each metadata column (system should be the highest; if language/speaker/augmentation is close or higher, clusters follow that instead):
+  language                  0.072
+  system                    0.065
+
+largest clusters:
+ cluster  size  n_systems                    top_system  purity                                                                                                                        composition
+       0  4160         50 tts_models_fa_custom_glow-tts   0.065 tts_models_fa_custom_glow-tts (271); facebook_mms-tts-swe (270); tts_models_it_mai_male_glow-tts (227); facebook_mms-tts-hun (223)
+       1   118          8         tts_models_pt_cv_vits   0.915               tts_models_pt_cv_vits (108); tts_models_bn_custom_vits-female (4); MatchaTTS (1); tts_models_bn_custom_vits-male (1)
+
+systems split most / merged most:
+                                         system   n  noise_frac  main_cluster  frac_in_main  n_clusters_used                                                                                                                                                                                      shares_cluster_with
+                                          Mars5  30       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                        MeloTTS 149       1.000            -1         0.000                0                                                                                                                                                                                                         
+                      tts_models_en_jenny_jenny  49       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_el_cv_vits   8       1.000            -1         0.000                0                                                                                                                                                                                                         
+           tts_models_de_thorsten_tacotron2-DCA   2       1.000            -1         0.000                0                                                                                                                                                                                                         
+                  tts_models_de_css10_vits-neon   4       1.000            -1         0.000                0                                                                                                                                                                                                         
+                  tts_models_it_mai_female_vits   9       1.000            -1         0.000                0                                                                                                                                                                                                         
+                tts_models_fr_mai_tacotron2-DDC   2       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                         vixTTS  17       1.000            -1         0.000                0                                                                                                                                                                                                         
+                          tts_models_ga_cv_vits   3       1.000            -1         0.000                0                                                                                                                                                                                                         
+                                      MatchaTTS 113       0.965             0         0.027                2 Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms-tts-rus, facebook_m
+                       tts_models_hu_css10_vits  30       0.967             0         0.033                1 MatchaTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms-tts-rus,
+tts_models_multilingual_multi-dataset_xtts_v1.1 300       0.937             0         0.063                1 MatchaTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms-tts-rus,
+                tts_models_en_ljspeech_glow-tts  25       0.920             0         0.080                1 MatchaTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms-tts-rus,
+           tts_models_en_ljspeech_tacotron2-DCA  48       0.896             0         0.083                2 MatchaTTS, Metavoice-1B, OpenVoiceV2, WhisperSpeech, e2-tts, f5-tts, facebook_mms-tts-deu, facebook_mms-tts-fin, facebook_mms-tts-fra, facebook_mms-tts-hun, facebook_mms-tts-nld, facebook_mms-tts-rus,

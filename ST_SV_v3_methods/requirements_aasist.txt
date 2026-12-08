@@ -1,0 +1,9 @@
+# PyTorch is installed separately by setup_env.sh (CUDA 12.8 build, needed for the RTX PRO 6000 Blackwell GPUs)
+numpy
+pandas
+scipy
+scikit-learn
+soundfile
+tqdm
+# only needed for MODEL_TYPE=refd:
+# transformers

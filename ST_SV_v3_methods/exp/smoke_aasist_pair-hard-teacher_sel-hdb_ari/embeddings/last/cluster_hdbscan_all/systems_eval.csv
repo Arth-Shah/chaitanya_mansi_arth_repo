@@ -1,0 +1,65 @@
+system,n,noise_frac,main_cluster,frac_in_main,n_clusters_used,shares_cluster_with
+f5-tts,300,1.0,-1,0.0,0,
+WhisperSpeech,300,1.0,-1,0.0,0,
+facebook_mms-tts-fra,300,1.0,-1,0.0,0,
+facebook_mms-tts-fin,300,1.0,-1,0.0,0,
+facebook_mms-tts-rus,300,1.0,-1,0.0,0,
+tts_models_da_cv_vits,300,1.0,-1,0.0,0,
+tts_models_multilingual_multi-dataset_xtts_v2,300,1.0,-1,0.0,0,
+tts_models_en_jenny_jenny,300,1.0,-1,0.0,0,
+tts_models_tr_common-voice_glow-tts,300,1.0,-1,0.0,0,
+tts_models_lv_cv_vits,300,1.0,-1,0.0,0,
+tts_models_it_mai_male_vits,300,1.0,-1,0.0,0,
+tts_models_pt_cv_vits,300,1.0,-1,0.0,0,
+tts_models_uk_mai_glow-tts,300,1.0,-1,0.0,0,
+facebook_mms-tts-swe,300,0.993,6,0.003,2,"facebook_mms-tts-deu, facebook_mms-tts-hun"
+MeloTTS,300,0.997,8,0.003,1,"Mars5, MatchaTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_mo"
+e2-tts,300,0.997,1,0.003,1,"Metavoice-1B, tts_models_en_multi-dataset_tortoise-v2, tts_models_zh-CN_baker_tacotron2-DDC-GST"
+tts_models_en_multi-dataset_tortoise-v2,300,0.997,1,0.003,1,"Metavoice-1B, e2-tts, tts_models_zh-CN_baker_tacotron2-DDC-GST"
+facebook_mms-tts-nld,300,0.997,8,0.003,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models_bn_custo"
+OpenVoiceV2,300,0.997,8,0.003,1,"Mars5, MatchaTTS, MeloTTS, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models"
+tts_models_mt_cv_vits,300,0.997,4,0.003,1,"tts_models_bg_cv_vits, tts_models_lt_cv_vits, tts_models_ro_cv_vits, tts_models_sl_cv_vits"
+tts_models_sl_cv_vits,300,0.997,4,0.003,1,"tts_models_bg_cv_vits, tts_models_lt_cv_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits"
+tts_models_multilingual_multi-dataset_xtts_v1.1,300,0.993,8,0.007,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+tts_models_sv_cv_vits,300,0.993,8,0.007,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+parler_tts_mini_v1,300,0.99,8,0.01,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models_bn_cus"
+griffin_lim,300,0.983,8,0.017,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models"
+tts_models_bn_custom_vits-male,300,0.98,8,0.02,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+parler_tts_large_v1,300,0.98,8,0.02,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models_bn_cust"
+tts_models_ro_cv_vits,300,0.98,4,0.02,1,"tts_models_bg_cv_vits, tts_models_lt_cv_vits, tts_models_mt_cv_vits, tts_models_sl_cv_vits"
+tts_models_de_thorsten_tacotron2-DCA,300,0.973,8,0.027,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+tts_models_en_blizzard2013_capacitron-t2-c50,300,0.97,7,0.027,2,"facebook_mms-tts-hun, facebook_mms-tts-swe, tts_models_fa_custom_glow-tts, tts_models_it_mai_male_glow-tts"
+Metavoice-1B,300,0.97,1,0.03,1,"e2-tts, tts_models_en_multi-dataset_tortoise-v2, tts_models_zh-CN_baker_tacotron2-DDC-GST"
+Mars5,300,0.97,8,0.03,1,"MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_"
+tts_models_hu_css10_vits,300,0.967,8,0.033,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+tts_models_en_ljspeech_vits--neon,91,0.956,3,0.033,2,"tts_models_en_ljspeech_overflow, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_vits"
+tts_models_en_ljspeech_tacotron2-DDC_ph,300,0.967,2,0.033,1,"tts_models_en_ljspeech_glow-tts, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_vits, tts_models_en_ljspeech_vits--neon"
+tts_models_en_ljspeech_vits,209,0.952,3,0.033,2,"tts_models_en_ljspeech_overflow, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_vits--neon"
+optispeech,300,0.967,8,0.033,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_model"
+tts_models_ga_cv_vits,300,0.963,8,0.037,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+microsoft_speecht5_tts,300,0.963,8,0.037,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_models_bn_custom_"
+tts_models_en_ljspeech_tacotron2-DCA,300,0.957,2,0.043,1,"tts_models_en_ljspeech_glow-tts, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_en_ljspeech_vits, tts_models_en_ljspeech_vits--neon"
+tts_models_bg_cv_vits,300,0.95,8,0.047,2,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bn_custom"
+MatchaTTS,300,0.943,8,0.057,1,"Mars5, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vits, tts_mode"
+tts_models_en_ljspeech_overflow,300,0.94,3,0.06,1,"tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_vits, tts_models_en_ljspeech_vits--neon"
+facebook_mms-tts-hun,300,0.933,6,0.063,2,"facebook_mms-tts-deu, facebook_mms-tts-swe"
+tts_models_en_ljspeech_tacotron2-DDC,156,0.897,2,0.071,2,"tts_models_en_ljspeech_glow-tts, tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_en_ljspeech_vits, tts_models_en_ljspeech_vits--neon"
+tts_models_el_cv_vits,300,0.927,8,0.073,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+facebook_mms-tts-deu,300,0.92,6,0.08,1,"facebook_mms-tts-hun, facebook_mms-tts-swe"
+tts_models_bn_custom_vits-female,300,0.907,8,0.093,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+vixTTS,300,0.887,8,0.113,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+tts_models_multilingual_multi-dataset_bark,300,0.88,8,0.12,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+tts_models_fr_css10_vits,300,0.857,10,0.137,3,
+suno_bark,144,0.84,8,0.16,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark-small, tts_models_bg_cv_vits, tts_mode"
+tts_models_en_ljspeech_glow-tts,300,0.83,2,0.17,1,"tts_models_en_ljspeech_tacotron2-DCA, tts_models_en_ljspeech_tacotron2-DDC, tts_models_en_ljspeech_tacotron2-DDC_ph, tts_models_en_ljspeech_vits, tts_models_en_ljspeech_vits--neon"
+suno_bark-small,300,0.82,8,0.18,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, tts_models_bg_cv_vits, tts_models_bn_"
+tts_models_de_css10_vits-neon,300,0.717,5,0.19,2,
+tts_models_it_mai_female_vits,300,0.79,8,0.21,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+tts_models_it_mai_male_glow-tts,300,0.743,7,0.257,1,"facebook_mms-tts-hun, facebook_mms-tts-swe, tts_models_en_blizzard2013_capacitron-t2-c50, tts_models_fa_custom_glow-tts"
+tts_models_de_thorsten_vits,300,0.69,9,0.31,1,"tts_models_de_thorsten_tacotron2-DDC, tts_models_fr_css10_vits"
+tts_models_fa_custom_glow-tts,300,0.683,7,0.317,1,"facebook_mms-tts-hun, facebook_mms-tts-swe, tts_models_en_blizzard2013_capacitron-t2-c50, tts_models_it_mai_male_glow-tts"
+tts_models_de_thorsten_tacotron2-DDC,300,0.663,9,0.337,1,"tts_models_de_thorsten_vits, tts_models_fr_css10_vits"
+tts_models_zh-CN_baker_tacotron2-DDC-GST,300,0.55,1,0.35,3,"Metavoice-1B, e2-tts, tts_models_en_multi-dataset_tortoise-v2"
+tts_models_lt_cv_vits,300,0.53,4,0.47,1,"tts_models_bg_cv_vits, tts_models_mt_cv_vits, tts_models_ro_cv_vits, tts_models_sl_cv_vits"
+tts_models_fr_mai_tacotron2-DDC,300,0.497,8,0.503,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
+tts_models_en_ek1_tacotron2,300,0.43,8,0.57,1,"Mars5, MatchaTTS, MeloTTS, OpenVoiceV2, facebook_mms-tts-nld, griffin_lim, microsoft_speecht5_tts, optispeech, parler_tts_large_v1, parler_tts_mini_v1, suno_bark, suno_bark-small, tts_models_bg_cv_vit"
